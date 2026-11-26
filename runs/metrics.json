@@ -1,0 +1,2818 @@
+{
+  "primary": {
+    "direct": {
+      "n": 23,
+      "verdict_correct": 23,
+      "macro_f1": 1.0,
+      "numeric_cases": 18,
+      "threshold_correct": 18,
+      "evidence_correct": 18,
+      "joint_correct": 23,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 6,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 6,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 6,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 5
+        }
+      },
+      "cases": [
+        {
+          "id": "A01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A02",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A03",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": 200,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A04",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A06",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A07",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A08",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 450,
+          "threshold_predicted": 450,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A11",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A12",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": 333.3333333333333,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 560,
+          "threshold_predicted": 560,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": 200,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A17",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A18",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A19",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A20",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 225,
+          "threshold_predicted": 225,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A21",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A22",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": 350,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A23",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A24",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 23,
+      "verdict_correct": 23,
+      "macro_f1": 1.0,
+      "numeric_cases": 18,
+      "threshold_correct": 18,
+      "evidence_correct": 18,
+      "joint_correct": 23,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 6,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 6,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 6,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 5
+        }
+      },
+      "cases": [
+        {
+          "id": "A01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A02",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A03",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": "200",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A04",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A06",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A07",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A08",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 450,
+          "threshold_predicted": "450",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A11",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A12",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": "1000/3",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 560,
+          "threshold_predicted": "560",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": "200",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A17",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A18",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A19",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A20",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 225,
+          "threshold_predicted": "225",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A21",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A22",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": "350",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A23",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A24",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    }
+  },
+  "all_original": {
+    "direct": {
+      "n": 24,
+      "verdict_correct": 24,
+      "macro_f1": 1.0,
+      "numeric_cases": 18,
+      "threshold_correct": 18,
+      "evidence_correct": 18,
+      "joint_correct": 24,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 6,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 6,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 6,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 6
+        }
+      },
+      "cases": [
+        {
+          "id": "A01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A02",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A03",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": 200,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A04",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A06",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A07",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A08",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A09",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 450,
+          "threshold_predicted": 450,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A11",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A12",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": 333.3333333333333,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 560,
+          "threshold_predicted": 560,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": 200,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A17",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A18",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A19",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A20",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 225,
+          "threshold_predicted": 225,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A21",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A22",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": 350,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A23",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A24",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 24,
+      "verdict_correct": 24,
+      "macro_f1": 1.0,
+      "numeric_cases": 18,
+      "threshold_correct": 18,
+      "evidence_correct": 18,
+      "joint_correct": 24,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 6,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 6,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 6,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 6
+        }
+      },
+      "cases": [
+        {
+          "id": "A01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A02",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A03",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": "200",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A04",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A06",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A07",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A08",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A09",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 450,
+          "threshold_predicted": "450",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A11",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A12",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": "1000/3",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 560,
+          "threshold_predicted": "560",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": "200",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A17",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A18",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A19",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A20",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 225,
+          "threshold_predicted": "225",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A21",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A22",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": "350",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A23",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A24",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    }
+  },
+  "all_fixed_week_intensity": {
+    "direct": {
+      "n": 24,
+      "verdict_correct": 23,
+      "macro_f1": 0.958041958041958,
+      "numeric_cases": 19,
+      "threshold_correct": 18,
+      "evidence_correct": 18,
+      "joint_correct": 23,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 6,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 1
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 6,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 6,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 5
+        }
+      },
+      "cases": [
+        {
+          "id": "A01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A02",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A03",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": 200,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A04",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A06",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A07",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A08",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A09",
+          "expected": "conditional_conflict",
+          "predicted": "insufficient_information",
+          "verdict_ok": false,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": null,
+          "threshold_ok": false,
+          "evidence_ok": false
+        },
+        {
+          "id": "A10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 450,
+          "threshold_predicted": 450,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A11",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A12",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": 333.3333333333333,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 560,
+          "threshold_predicted": 560,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": 200,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A17",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A18",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": 600,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A19",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A20",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 225,
+          "threshold_predicted": 225,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A21",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A22",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": 350,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A23",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A24",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 24,
+      "verdict_correct": 23,
+      "macro_f1": 0.958041958041958,
+      "numeric_cases": 19,
+      "threshold_correct": 18,
+      "evidence_correct": 18,
+      "joint_correct": 23,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 6,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 1
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 6,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 6,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 5
+        }
+      },
+      "cases": [
+        {
+          "id": "A01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A02",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A03",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": "200",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A04",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A06",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A07",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A08",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A09",
+          "expected": "conditional_conflict",
+          "predicted": "insufficient_information",
+          "verdict_ok": false,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": null,
+          "threshold_ok": false,
+          "evidence_ok": false
+        },
+        {
+          "id": "A10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 450,
+          "threshold_predicted": "450",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A11",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A12",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1000/3",
+          "threshold_predicted": "1000/3",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 560,
+          "threshold_predicted": "560",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 200,
+          "threshold_predicted": "200",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A17",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A18",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 600,
+          "threshold_predicted": "600",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A19",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A20",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 225,
+          "threshold_predicted": "225",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A21",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A22",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": "350",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A23",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "A24",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    }
+  },
+  "stress_primary": {
+    "direct": {
+      "n": 15,
+      "verdict_correct": 15,
+      "macro_f1": 1.0,
+      "numeric_cases": 12,
+      "threshold_correct": 12,
+      "evidence_correct": 12,
+      "joint_correct": 15,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 5,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 3,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 4,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 3
+        }
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B02",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B03",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B04",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 552,
+          "threshold_predicted": 552,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B06",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 700,
+          "threshold_predicted": 700,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B07",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B08",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1250/3",
+          "threshold_predicted": 416.6666666666667,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B11",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B12",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": 350,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 15,
+      "verdict_correct": 15,
+      "macro_f1": 1.0,
+      "numeric_cases": 12,
+      "threshold_correct": 12,
+      "evidence_correct": 12,
+      "joint_correct": 15,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 5,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 3,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 4,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 3
+        }
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B02",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B03",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B04",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 552,
+          "threshold_predicted": "552",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B06",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 700,
+          "threshold_predicted": "700",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B07",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B08",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1250/3",
+          "threshold_predicted": "1250/3",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B11",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B12",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": "350",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    }
+  },
+  "stress_all": {
+    "direct": {
+      "n": 16,
+      "verdict_correct": 16,
+      "macro_f1": 1.0,
+      "numeric_cases": 12,
+      "threshold_correct": 12,
+      "evidence_correct": 12,
+      "joint_correct": 16,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 5,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 3,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 4,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 4
+        }
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B02",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B03",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B04",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 552,
+          "threshold_predicted": 552,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B06",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 700,
+          "threshold_predicted": 700,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B07",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B08",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B09",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1250/3",
+          "threshold_predicted": 416.6666666666667,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B11",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B12",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": 350,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 16,
+      "verdict_correct": 16,
+      "macro_f1": 1.0,
+      "numeric_cases": 12,
+      "threshold_correct": 12,
+      "evidence_correct": 12,
+      "joint_correct": 16,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 5,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 3,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 4,
+          "insufficient_information": 0
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 4
+        }
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B02",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B03",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B04",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 552,
+          "threshold_predicted": "552",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B06",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 700,
+          "threshold_predicted": "700",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B07",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B08",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B09",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1250/3",
+          "threshold_predicted": "1250/3",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B11",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B12",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": "350",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    }
+  },
+  "stress_peak_as_power_ceiling": {
+    "direct": {
+      "n": 16,
+      "verdict_correct": 15,
+      "macro_f1": 0.9365079365079365,
+      "numeric_cases": 12,
+      "threshold_correct": 12,
+      "evidence_correct": 12,
+      "joint_correct": 15,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 5,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 3,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 4,
+          "insufficient_information": 1
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 3
+        }
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B02",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B03",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B04",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 552,
+          "threshold_predicted": 552,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B06",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 700,
+          "threshold_predicted": 700,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B07",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B08",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B09",
+          "expected": "no_conflict",
+          "predicted": "insufficient_information",
+          "verdict_ok": false,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1250/3",
+          "threshold_predicted": 416.6666666666667,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B11",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": 300,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B12",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": 350,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": 250,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": 500,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": 400,
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "n": 16,
+      "verdict_correct": 15,
+      "macro_f1": 0.9365079365079365,
+      "numeric_cases": 12,
+      "threshold_correct": 12,
+      "evidence_correct": 12,
+      "joint_correct": 15,
+      "confusion": {
+        "conditional_conflict": {
+          "conditional_conflict": 5,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "always_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 3,
+          "no_conflict": 0,
+          "insufficient_information": 0
+        },
+        "no_conflict": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 4,
+          "insufficient_information": 1
+        },
+        "insufficient_information": {
+          "conditional_conflict": 0,
+          "always_conflict": 0,
+          "no_conflict": 0,
+          "insufficient_information": 3
+        }
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B02",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B03",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B04",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 552,
+          "threshold_predicted": "552",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B05",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B06",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 700,
+          "threshold_predicted": "700",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B07",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B08",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B09",
+          "expected": "no_conflict",
+          "predicted": "insufficient_information",
+          "verdict_ok": false,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B10",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": "1250/3",
+          "threshold_predicted": "1250/3",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B11",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 300,
+          "threshold_predicted": "300",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B12",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 350,
+          "threshold_predicted": "350",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B13",
+          "expected": "insufficient_information",
+          "predicted": "insufficient_information",
+          "verdict_ok": true,
+          "threshold_expected": null,
+          "threshold_predicted": null,
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B14",
+          "expected": "conditional_conflict",
+          "predicted": "conditional_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 250,
+          "threshold_predicted": "250",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B15",
+          "expected": "no_conflict",
+          "predicted": "no_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 500,
+          "threshold_predicted": "500",
+          "threshold_ok": true,
+          "evidence_ok": true
+        },
+        {
+          "id": "B16",
+          "expected": "always_conflict",
+          "predicted": "always_conflict",
+          "verdict_ok": true,
+          "threshold_expected": 400,
+          "threshold_predicted": "400",
+          "threshold_ok": true,
+          "evidence_ok": true
+        }
+      ]
+    }
+  }
+}

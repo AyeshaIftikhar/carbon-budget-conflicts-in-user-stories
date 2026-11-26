@@ -1,0 +1,314 @@
+[
+  {
+    "id": "A01",
+    "verdict": "conditional_conflict",
+    "threshold": "400",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "2",
+    "cap_g_per_day": "800",
+    "grid_low_g_per_kwh": "250",
+    "grid_high_g_per_kwh": "600"
+  },
+  {
+    "id": "A02",
+    "verdict": "no_conflict",
+    "threshold": "400",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "2",
+    "cap_g_per_day": "800",
+    "grid_low_g_per_kwh": "200",
+    "grid_high_g_per_kwh": "400"
+  },
+  {
+    "id": "A03",
+    "verdict": "always_conflict",
+    "threshold": "200",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "5",
+    "cap_g_per_day": "1000",
+    "grid_low_g_per_kwh": "300",
+    "grid_high_g_per_kwh": "500"
+  },
+  {
+    "id": "A04",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null,
+    "reason": "incompatible_scopes"
+  },
+  {
+    "id": "A05",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null,
+    "reason": "missing_or_duplicate_clauses"
+  },
+  {
+    "id": "A06",
+    "verdict": "conditional_conflict",
+    "threshold": "500",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "6/5",
+    "cap_g_per_day": "600",
+    "grid_low_g_per_kwh": "300",
+    "grid_high_g_per_kwh": "700"
+  },
+  {
+    "id": "A07",
+    "verdict": "no_conflict",
+    "threshold": "600",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "3/10",
+    "cap_g_per_day": "180",
+    "grid_low_g_per_kwh": "100",
+    "grid_high_g_per_kwh": "600"
+  },
+  {
+    "id": "A08",
+    "verdict": "always_conflict",
+    "threshold": "250",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "2",
+    "cap_g_per_day": "500",
+    "grid_low_g_per_kwh": "260",
+    "grid_high_g_per_kwh": "420"
+  },
+  {
+    "id": "A09",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null,
+    "reason": "missing_or_duplicate_clauses"
+  },
+  {
+    "id": "A10",
+    "verdict": "conditional_conflict",
+    "threshold": "450",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "2",
+    "cap_g_per_day": "900",
+    "grid_low_g_per_kwh": "400",
+    "grid_high_g_per_kwh": "550"
+  },
+  {
+    "id": "A11",
+    "verdict": "no_conflict",
+    "threshold": "600",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "48/25",
+    "cap_g_per_day": "1152",
+    "grid_low_g_per_kwh": "0",
+    "grid_high_g_per_kwh": "500"
+  },
+  {
+    "id": "A12",
+    "verdict": "always_conflict",
+    "threshold": "1000/3",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "9/5",
+    "cap_g_per_day": "600",
+    "grid_low_g_per_kwh": "400",
+    "grid_high_g_per_kwh": "700"
+  },
+  {
+    "id": "A13",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null,
+    "reason": "missing_or_duplicate_clauses"
+  },
+  {
+    "id": "A14",
+    "verdict": "conditional_conflict",
+    "threshold": "560",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "5/4",
+    "cap_g_per_day": "700",
+    "grid_low_g_per_kwh": "300",
+    "grid_high_g_per_kwh": "600"
+  },
+  {
+    "id": "A15",
+    "verdict": "no_conflict",
+    "threshold": "600",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "6/5",
+    "cap_g_per_day": "720",
+    "grid_low_g_per_kwh": "350",
+    "grid_high_g_per_kwh": "600"
+  },
+  {
+    "id": "A16",
+    "verdict": "always_conflict",
+    "threshold": "200",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "4",
+    "cap_g_per_day": "800",
+    "grid_low_g_per_kwh": "201",
+    "grid_high_g_per_kwh": "450"
+  },
+  {
+    "id": "A17",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null,
+    "reason": "missing_or_duplicate_clauses"
+  },
+  {
+    "id": "A18",
+    "verdict": "conditional_conflict",
+    "threshold": "600",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "3/2",
+    "cap_g_per_day": "900",
+    "grid_low_g_per_kwh": "500",
+    "grid_high_g_per_kwh": "750"
+  },
+  {
+    "id": "A19",
+    "verdict": "no_conflict",
+    "threshold": "500",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "11/10",
+    "cap_g_per_day": "550",
+    "grid_low_g_per_kwh": "100",
+    "grid_high_g_per_kwh": "500"
+  },
+  {
+    "id": "A20",
+    "verdict": "always_conflict",
+    "threshold": "225",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "4",
+    "cap_g_per_day": "900",
+    "grid_low_g_per_kwh": "240",
+    "grid_high_g_per_kwh": "900"
+  },
+  {
+    "id": "A21",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null,
+    "reason": "missing_or_duplicate_clauses"
+  },
+  {
+    "id": "A22",
+    "verdict": "conditional_conflict",
+    "threshold": "350",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "9/5",
+    "cap_g_per_day": "630",
+    "grid_low_g_per_kwh": "350",
+    "grid_high_g_per_kwh": "500"
+  },
+  {
+    "id": "A23",
+    "verdict": "no_conflict",
+    "threshold": "300",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "1/2",
+    "cap_g_per_day": "150",
+    "grid_low_g_per_kwh": "100",
+    "grid_high_g_per_kwh": "300"
+  },
+  {
+    "id": "A24",
+    "verdict": "always_conflict",
+    "threshold": "250",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ],
+    "minimum_kwh_per_day": "4",
+    "cap_g_per_day": "1000",
+    "grid_low_g_per_kwh": "260",
+    "grid_high_g_per_kwh": "610"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "B01",
+    "scope": "North live gallery, daily operations",
+    "clauses": {
+      "1": "5,000 daily successful jobs in QA is the test target.",
+      "2": "North live carbon cap is 0.9 kg CO2e per day.",
+      "3": "For North live the minimum is 1.44 kJ per successfully processed image.",
+      "4": "The North live site must successfully process at least 7,500 images every day.",
+      "5": "The North live grid is 200 to 450 g CO2e/kWh.",
+      "6": "A marketing note uses 180 g CO2e/kWh for a different region."
+    }
+  },
+  {
+    "id": "B02",
+    "scope": "South live preview, daily operations",
+    "clauses": {
+      "1": "The South live grid is between 200 and 300 g CO2e/kWh, endpoints included.",
+      "2": "At least 8,000 successful images/day is a North pilot target.",
+      "3": "South live requires 5,000 or more successful images per day.",
+      "4": "A South live energy test shows at most 0.9 Wh per image.",
+      "5": "The North pilot floor is 0.4 Wh per successful image.",
+      "6": "For South live use at most 0.6 kg CO2e per day."
+    }
+  },
+  {
+    "id": "B03",
+    "scope": "Live archive in region East, daily operations",
+    "clauses": {
+      "1": "East live electricity is capped at 0.45 kg CO2e per day.",
+      "2": "The disaster recovery environment is capped at 0.25 kg CO2e per day.",
+      "3": "East live must complete at least 2,500 images successfully every hour throughout the day.",
+      "4": "East live has a floor of 30 Wh for each batch of 1,000 successful images.",
+      "5": "Grid carbon intensity for East live is 250 to 550 g CO2e/kWh inclusive.",
+      "6": "East live measured a peak runtime power of 200 W."
+    }
+  },
+  {
+    "id": "B04",
+    "scope": "Live image indexing, daily operations",
+    "clauses": {
+      "1": "The historical billing report refers to 0.3 kg CO2e/day as a target for the retired system.",
+      "2": "At least 20,000 successful jobs are required per day for live indexing.",
+      "3": "A live indexing energy floor of 180 J applies per successfully completed job.",
+      "4": "The current operational budget for live indexing is 23 g CO2e each hour, assessed as a summed daily budget for 24 hours.",
+      "5": "The live indexing grid can span 250,000 to 552,000 g CO2e/MWh.",
+      "6": "The previous indexing grid emitted 0.73 kg CO2e/kWh on average."
+    }
+  },
+  {
+    "id": "B05",
+    "scope": "West live validation, daily operations",
+    "clauses": {
+      "1": "The West live cap is 0.8 kg CO2e daily including electricity for the full validation workflow.",
+      "2": "The energy floor for West live is 0.24 Wh per failed upload attempt. No failure count is required.",
+      "3": "Successful validations per day in West live shall be at least 9,000.",
+      "4": "West live grid range is 200 to 700 g CO2e/kWh.",
+      "5": "A floor of 0.2 Wh per successful validation is available only for a separate local QA deployment.",
+      "6": "The maximum measured energy in West live is 0.7 Wh per successful validation."
+    }
+  },
+  {
+    "id": "B06",
+    "scope": "Live compliance image upload, daily operations",
+    "clauses": {
+      "1": "The security scanner alone has a reporting budget of 250 g CO2e/day.",
+      "2": "The full live upload workflow must complete at least 12,000 successful images/day.",
+      "3": "For the full live workflow, energy is at least 150 mWh per successful image.",
+      "4": "The current full-workflow cap is 1.26 kg CO2e/day, inclusive.",
+      "5": "The grid intensity for the live workflow can be 690 to 700 g CO2e/kWh, endpoints included.",
+      "6": "The scanner alone has a workload floor of 100 jobs/hour throughout the day."
+    }
+  },
+  {
+    "id": "B07",
+    "scope": "Production image conversion at Lake site, daily operations",
+    "clauses": {
+      "1": "The Lake site's grid factors are 0.501 to 0.7 kg CO2e/kWh.",
+      "2": "At least 3,000 successful images daily must be processed at the Lake site in production.",
+      "3": "Production at Lake requires at least 1.2 kJ per successful image converted.",
+      "4": "The Lake site production cap is 500 g CO2e per day.",
+      "5": "At Hill the separate production cap is 0.9 kg CO2e/day.",
+      "6": "The Lake site's production weekly total averaged 18,000 images last month."
+    }
+  },
+  {
+    "id": "B08",
+    "scope": "Current gallery ingestion, daily operations",
+    "clauses": {
+      "1": "The current gallery ingestion service must complete at least 14,000 successful images each day.",
+      "2": "At least 720 J are used for each successfully ingested image in the current service.",
+      "3": "The current operational cap is 1.12 kg CO2e daily.",
+      "4": "A former 0.98 kg CO2e daily cap was superseded by the current cap.",
+      "5": "The current service's grid intensity is 380 to 450 g CO2e/kWh.",
+      "6": "The previous service used approximately 600 J per image."
+    }
+  },
+  {
+    "id": "B09",
+    "scope": "Live diagram processing, daily operations",
+    "clauses": {
+      "1": "At least 2,000 live jobs must succeed per hour across all 24 hours.",
+      "2": "The live workflow uses at most 0.25 Wh of operational electricity per successful job.",
+      "3": "The grid range for live operations is 190 to 260 g CO2e/kWh.",
+      "4": "The maximum live carbon emissions per day are 2.4 kg CO2e.",
+      "5": "The development benchmark provides a lower bound of 0.2 Wh per successful job.",
+      "6": "A peak power of 260 W was reported for the live workflow, with no runtime."
+    }
+  },
+  {
+    "id": "B10",
+    "scope": "Current live media indexer, daily operations",
+    "clauses": {
+      "1": "The live indexer processes at least 30,000 images successfully every day.",
+      "2": "The new operational cap is 0.75 kg CO2e each day.",
+      "3": "Grid carbon intensity can vary from 300 to 700 g CO2e/kWh.",
+      "4": "Electricity is at least 0.06 Wh per image successfully processed by the live indexer.",
+      "5": "The project proposal earlier suggested a goal of at least 50,000 images daily for a future release.",
+      "6": "The live metadata component alone uses at least 0.08 Wh per completed metadata job at a different service boundary."
+    }
+  },
+  {
+    "id": "B11",
+    "scope": "Image moderation live service, daily operations",
+    "clauses": {
+      "1": "The staging service runs at a grid intensity of 510 to 720 g CO2e/kWh.",
+      "2": "Live must complete at least 4,000 successful image jobs each day.",
+      "3": "Operational carbon emissions in live are capped at 720 g CO2e/day.",
+      "4": "The live energy floor for the whole workflow is 0.6 Wh per successful image.",
+      "5": "The production grid range is 301 to 420 g CO2e/kWh.",
+      "6": "At least 400 images a day are dropped in the staging load test."
+    }
+  },
+  {
+    "id": "B12",
+    "scope": "Live illustration renderer, daily operations",
+    "clauses": {
+      "1": "Daily operational electricity emissions for the live renderer must be no more than 0.42 kg CO2e.",
+      "2": "The live renderer uses a minimum of 0.12 Wh per successfully rendered illustration.",
+      "3": "For the live renderer, grid carbon intensity lies in the inclusive range 300 to 350 g CO2e/kWh.",
+      "4": "The renderer must complete at least 10,000 illustrations successfully every day.",
+      "5": "The shared lab has a target of no more than 0.35 kg CO2e per day across all its applications.",
+      "6": "A previous plan quoted the range 380–420 g CO2e/kWh for a backup region."
+    }
+  },
+  {
+    "id": "B13",
+    "scope": "Production art portal, daily operations",
+    "clauses": {
+      "1": "Production processes no fewer than 16,000 successful images each day.",
+      "2": "Production grid carbon intensity may range from 250 to 500 g CO2e/kWh.",
+      "3": "The current electricity cap of 0.6 kg CO2e per day applies only to the staging art portal.",
+      "4": "Production energy use is at least 0.09 kWh per 1,000 successful images.",
+      "5": "An earlier draft proposed a production emissions cap of 0.4 kg CO2e/day and it was withdrawn.",
+      "6": "Production emissions were 0.5 kg CO2e on a historical day, with no approved production cap stated in the current requirements."
+    }
+  },
+  {
+    "id": "B14",
+    "scope": "Live photograph optimizer, daily operations",
+    "clauses": {
+      "1": "The minimum daily workload for live is 40,000 successful images.",
+      "2": "The current live floor is 180 J per successful image.",
+      "3": "The current daily live carbon cap for the declared workflow is 0.5 kg CO2e.",
+      "4": "For live, the documented range is 0.25–0.4 kg CO2e/kWh.",
+      "5": "A proposed future electricity cap of 0.8 kg CO2e per day is not yet approved.",
+      "6": "A different optimizer was benchmarked at 150 J per completed image."
+    }
+  },
+  {
+    "id": "B15",
+    "scope": "Daytime operational proof generator, daily operations",
+    "clauses": {
+      "1": "At least 1,000 proof images must succeed each hour between 08:00 and 12:00. Each of these four one-hour windows has this floor.",
+      "2": "The energy floor is 0.25 Wh for each successful proof for the same generator.",
+      "3": "Grid carbon intensity for the generator is 200 to 500 g CO2e/kWh.",
+      "4": "The generator's daily operational carbon cap is 0.5 kg CO2e.",
+      "5": "The overnight system has a target of at least 1,200 jobs every hour, but is a different service.",
+      "6": "The generator has no required work outside the four stated windows."
+    }
+  },
+  {
+    "id": "B16",
+    "scope": "Production image quality monitor, daily operations",
+    "clauses": {
+      "1": "Production requires at least 2,500 successful image checks daily.",
+      "2": "Production must emit at most 0.3 kg CO2e per day.",
+      "3": "The grid factor used for decisions has a range of 401–550 g CO2e/kWh.",
+      "4": "Production electricity use is no less than 300 Wh per 1,000 successful image checks.",
+      "5": "A weekly plan mentions at least 30,000 uploads, which is a different metric and a future target.",
+      "6": "An unapproved cap of 0.6 kg CO2e/day applies only to a proposed redesign."
+    }
+  }
+]

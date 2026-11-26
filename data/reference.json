@@ -1,0 +1,236 @@
+[
+  {
+    "id": "A01",
+    "verdict": "conditional_conflict",
+    "threshold": 400,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A02",
+    "verdict": "no_conflict",
+    "threshold": 400,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A03",
+    "verdict": "always_conflict",
+    "threshold": 200,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A04",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null
+  },
+  {
+    "id": "A05",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null
+  },
+  {
+    "id": "A06",
+    "verdict": "conditional_conflict",
+    "threshold": 500,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A07",
+    "verdict": "no_conflict",
+    "threshold": 600,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A08",
+    "verdict": "always_conflict",
+    "threshold": 250,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A09",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null
+  },
+  {
+    "id": "A10",
+    "verdict": "conditional_conflict",
+    "threshold": 450,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A11",
+    "verdict": "no_conflict",
+    "threshold": 600,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A12",
+    "verdict": "always_conflict",
+    "threshold": "1000/3",
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A13",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null
+  },
+  {
+    "id": "A14",
+    "verdict": "conditional_conflict",
+    "threshold": 560,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A15",
+    "verdict": "no_conflict",
+    "threshold": 600,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A16",
+    "verdict": "always_conflict",
+    "threshold": 200,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A17",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null
+  },
+  {
+    "id": "A18",
+    "verdict": "conditional_conflict",
+    "threshold": 600,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A19",
+    "verdict": "no_conflict",
+    "threshold": 500,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A20",
+    "verdict": "always_conflict",
+    "threshold": 225,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A21",
+    "verdict": "insufficient_information",
+    "threshold": null,
+    "evidence": null
+  },
+  {
+    "id": "A22",
+    "verdict": "conditional_conflict",
+    "threshold": 350,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A23",
+    "verdict": "no_conflict",
+    "threshold": 300,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  },
+  {
+    "id": "A24",
+    "verdict": "always_conflict",
+    "threshold": 250,
+    "evidence": [
+      "W",
+      "E",
+      "C",
+      "G"
+    ]
+  }
+]

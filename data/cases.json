@@ -1,0 +1,266 @@
+[
+  {
+    "id": "A01",
+    "workflow": "nightly intake",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 10,000 images must complete each day.",
+      "E": "Processing consumes at least 0.2 Wh per completed image.",
+      "C": "Daily operational electricity emissions must be at most 0.8 kg CO2e.",
+      "G": "The site operates between 250 and 600 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A02",
+    "workflow": "archive restoration",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete at least 5,000 successful image jobs per day.",
+      "E": "Each successful job takes at least 1.44 kJ of electricity.",
+      "C": "The operating ceiling is 800 g CO2e per day.",
+      "G": "Grid intensity is 200–400 g CO2e/kWh inclusive."
+    }
+  },
+  {
+    "id": "A03",
+    "workflow": "high-volume catalog",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "The catalog must process no fewer than 20,000 successful images daily.",
+      "E": "Use a lower bound of 250 mWh per successful image.",
+      "C": "Stay within a daily cap of 1 kg CO2e.",
+      "G": "Allowed grid conditions are 300–500 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A04",
+    "workflow": "mobile thumbnail intake",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Required volume is at least 4,000 successfully processed images daily.",
+      "E": "A separate staging deployment has a floor of 0.2 Wh per successful image.",
+      "C": "Production must stay within 400 g CO2e per day.",
+      "G": "Production's grid intensity spans 200–650 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A05",
+    "workflow": "document preview",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "The preview service must finish at least 2,000 successful images each day.",
+      "E": "A planning estimate gives an upper bound of 2 Wh per image.",
+      "C": "Allow at most 1 kg CO2e per day.",
+      "G": "The grid intensity can range from 300 to 600 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A06",
+    "workflow": "timed photo receipts",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 100 images per hour must finish successfully throughout the day.",
+      "E": "Electricity use is at least 0.5 Wh for each completed image.",
+      "C": "The daily cap for operational emissions is 0.6 kg CO2e.",
+      "G": "The grid range is 0.3–0.7 kg CO2e/kWh."
+    }
+  },
+  {
+    "id": "A07",
+    "workflow": "proofing service",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 3,000 image proofs per day must finish successfully.",
+      "E": "The energy floor is 0.1 kWh per 1,000 successful proofs.",
+      "C": "The cap is 180 g CO2e per day.",
+      "G": "The site's grid intensity ranges from 100 to 600 g CO2e/kWh inclusive."
+    }
+  },
+  {
+    "id": "A08",
+    "workflow": "portfolio batches",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Process at least 8,000 successful images a day.",
+      "E": "For production the energy floor is 0.25 Wh per completed image.",
+      "C": "Daily electricity emissions may be no greater than 0.5 kg CO2e.",
+      "G": "This production location ranges from 260 to 420 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A09",
+    "workflow": "render queue",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Weekly target is at least 35,000 successful images. The daily distribution is unspecified.",
+      "E": "Energy use is at least 0.3 Wh per successful image.",
+      "C": "Do not exceed 0.5 kg CO2e on any day.",
+      "G": "Grid intensity spans 100–600 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A10",
+    "workflow": "image enrichment",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete at least 12,000 successful images a day.",
+      "E": "Electricity use is at least 600 J per successful image.",
+      "C": "The daily ceiling is 0.9 kg CO2e.",
+      "G": "The site varies between 400,000 and 550,000 g CO2e/MWh."
+    }
+  },
+  {
+    "id": "A11",
+    "workflow": "product thumbnails",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "The service must finish at least 1,000 successful images in every hour.",
+      "E": "Electricity use is at least 0.08 Wh per completed image.",
+      "C": "Limit operational electricity emissions to 1.152 kg CO2e per day.",
+      "G": "The grid range is 0–500 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A12",
+    "workflow": "document ingestion",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete a minimum of 9,000 images successfully per day.",
+      "E": "Use at least 0.2 Wh per successful image.",
+      "C": "The carbon cap is 600 g CO2e daily.",
+      "G": "Grid intensity is between 400 and 700 g CO2e/kWh inclusive."
+    }
+  },
+  {
+    "id": "A13",
+    "workflow": "receipts indexing",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Finish at least 10,000 images successfully each day.",
+      "E": "A load test gives a 0.3 Wh lower bound per rejected upload attempt. Energy for successful image processing is unreported.",
+      "C": "Allow up to 1 kg CO2e daily.",
+      "G": "The grid intensity spans 200–600 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A14",
+    "workflow": "legacy gallery migration",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete at least 50,000 successful images per day.",
+      "E": "The electricity floor is 90 J per successful image.",
+      "C": "Daily operating emissions must stay at or below 0.7 kg CO2e.",
+      "G": "The approved grid intensity range is 300–600 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A15",
+    "workflow": "metadata scanner",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 2,400 image jobs must succeed per day.",
+      "E": "Electricity use is no less than 0.5 Wh per successful job.",
+      "C": "The ceiling is 30 g CO2e per hour, with the same allowance in each of the 24 hours and assessed as a summed daily budget.",
+      "G": "Grid intensity is 350–600 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A16",
+    "workflow": "photo de-duplication",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Process at least 6,000 successful images every day.",
+      "E": "Use a floor of 2.4 kJ per successful image.",
+      "C": "At most 0.8 kg CO2e may be emitted from operational electricity per day.",
+      "G": "Allowed grid intensities range from 201 to 450 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A17",
+    "workflow": "preview fallback",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete at least 7,500 successful production preview jobs per day.",
+      "E": "A hardware note says peak power is at most 350 W. It gives no runtime or energy per completed image.",
+      "C": "Maximum daily operational electricity emissions are 0.6 kg CO2e.",
+      "G": "Guessing a runtime is prohibited. Grid intensity is 180–620 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A18",
+    "workflow": "research image archive",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "The workflow must complete at least 6,000 images a day.",
+      "E": "Electricity use is no less than 0.9 kJ per completed image.",
+      "C": "Operational electricity emissions must be no greater than 900 g CO2e daily.",
+      "G": "Grid intensity spans 0.5–0.75 kg CO2e/kWh."
+    }
+  },
+  {
+    "id": "A19",
+    "workflow": "accessibility thumbnails",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Ensure at least 11,000 image jobs complete successfully per day.",
+      "E": "Successful jobs consume at least 0.10 Wh each.",
+      "C": "Limit daily operational electricity emissions to 0.55 kg CO2e.",
+      "G": "Grid intensity spans 100–500 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A20",
+    "workflow": "scanned forms",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete at least 12,500 successful image jobs a day.",
+      "E": "Electricity use is at least 320 mWh per successful job.",
+      "C": "Daily emissions are capped at 0.9 kg CO2e.",
+      "G": "The grid factors available range from 240,000 to 900,000 g CO2e/MWh."
+    }
+  },
+  {
+    "id": "A21",
+    "workflow": "packing slip capture",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 12,000 successful images per day must be processed at Site East.",
+      "E": "The floor is 0.15 Wh per completed image at Site East.",
+      "C": "Site West alone must keep operational electricity emissions under 1 kg CO2e per day.",
+      "G": "Site East's grid intensity lies in 100–500 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A22",
+    "workflow": "image search ingestion",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 750 images must complete each hour, sustained across the day.",
+      "E": "Energy is at least 100 Wh per 1,000 successfully completed images.",
+      "C": "The daily operational carbon cap is 0.63 kg CO2e.",
+      "G": "The grid intensity is 350–500 inclusive in g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A23",
+    "workflow": "incremental preview",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "Complete at least 5,000 images per day.",
+      "E": "Energy use is at least 0.36 kJ per successful image.",
+      "C": "The carbon cap is 150 g CO2e/day.",
+      "G": "The permitted grid range is 100–300 g CO2e/kWh."
+    }
+  },
+  {
+    "id": "A24",
+    "workflow": "backup image intake",
+    "context": "All clauses refer to the same deployment, successful image-processing workflow, and reporting boundary unless stated otherwise. Hourly rates and allowances apply uniformly over 24 hours.",
+    "clauses": {
+      "W": "At least 4,000 images per day must finish successfully.",
+      "E": "Energy use is at least 1 Wh per successful image.",
+      "C": "At most 1 kg CO2e is allowed per day.",
+      "G": "Grid carbon intensity is between 0.26 and 0.61 kg CO2e/kWh."
+    }
+  }
+]
