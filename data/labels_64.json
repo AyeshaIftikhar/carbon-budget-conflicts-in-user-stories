@@ -1,0 +1,970 @@
+[
+  {
+    "id": "A01",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A01",
+      "verdict": "conditional_conflict",
+      "threshold": 400,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A02",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A02",
+      "verdict": "no_conflict",
+      "threshold": 400,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A03",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A03",
+      "verdict": "always_conflict",
+      "threshold": 200,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A04",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A04",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "A05",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "A06",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A06",
+      "verdict": "conditional_conflict",
+      "threshold": 500,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A07",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A07",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A08",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A08",
+      "verdict": "always_conflict",
+      "threshold": 250,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A09",
+    "dataset": "synthetic_initial",
+    "primary_analysis": false,
+    "reference": {
+      "id": "A09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "A10",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A10",
+      "verdict": "conditional_conflict",
+      "threshold": 450,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A11",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A11",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A12",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A12",
+      "verdict": "always_conflict",
+      "threshold": "1000/3",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A13",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "A14",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A14",
+      "verdict": "conditional_conflict",
+      "threshold": 560,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A15",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A15",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A16",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A16",
+      "verdict": "always_conflict",
+      "threshold": 200,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A17",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A17",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "A18",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A18",
+      "verdict": "conditional_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A19",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A19",
+      "verdict": "no_conflict",
+      "threshold": 500,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A20",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A20",
+      "verdict": "always_conflict",
+      "threshold": 225,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A21",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A21",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "A22",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A22",
+      "verdict": "conditional_conflict",
+      "threshold": 350,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A23",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A23",
+      "verdict": "no_conflict",
+      "threshold": 300,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "A24",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "reference": {
+      "id": "A24",
+      "verdict": "always_conflict",
+      "threshold": 250,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "B01",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B01",
+      "verdict": "conditional_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "B02",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B02",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "B03",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B03",
+      "verdict": "conditional_conflict",
+      "threshold": 250,
+      "evidence": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "B04",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B04",
+      "verdict": "no_conflict",
+      "threshold": 552,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "B05",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "B06",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B06",
+      "verdict": "no_conflict",
+      "threshold": 700,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "B07",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B07",
+      "verdict": "always_conflict",
+      "threshold": 500,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "B08",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B08",
+      "verdict": "conditional_conflict",
+      "threshold": 400,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "B09",
+    "dataset": "synthetic_stress",
+    "primary_analysis": false,
+    "reference": {
+      "id": "B09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "B10",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B10",
+      "verdict": "conditional_conflict",
+      "threshold": "1250/3",
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "B11",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B11",
+      "verdict": "always_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "B12",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B12",
+      "verdict": "no_conflict",
+      "threshold": 350,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "B13",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    }
+  },
+  {
+    "id": "B14",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B14",
+      "verdict": "conditional_conflict",
+      "threshold": 250,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "B15",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B15",
+      "verdict": "no_conflict",
+      "threshold": 500,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "B16",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "reference": {
+      "id": "B16",
+      "verdict": "always_conflict",
+      "threshold": 400,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "EXT01-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT01-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    }
+  },
+  {
+    "id": "EXT01-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT01-1",
+      "verdict": "always_conflict",
+      "threshold": 30,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    }
+  },
+  {
+    "id": "EXT01-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT01-2",
+      "verdict": "conditional_conflict",
+      "threshold": 80,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    }
+  },
+  {
+    "id": "EXT01-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT01-3",
+      "verdict": "no_conflict",
+      "threshold": 250,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    }
+  },
+  {
+    "id": "EXT02-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT02-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    }
+  },
+  {
+    "id": "EXT02-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT02-1",
+      "verdict": "always_conflict",
+      "threshold": 40,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.36
+    }
+  },
+  {
+    "id": "EXT02-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT02-2",
+      "verdict": "conditional_conflict",
+      "threshold": 120,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.36
+    }
+  },
+  {
+    "id": "EXT02-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT02-3",
+      "verdict": "no_conflict",
+      "threshold": 247,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.36
+    }
+  },
+  {
+    "id": "EXT03-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT03-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    }
+  },
+  {
+    "id": "EXT03-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT03-1",
+      "verdict": "always_conflict",
+      "threshold": 20,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    }
+  },
+  {
+    "id": "EXT03-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT03-2",
+      "verdict": "conditional_conflict",
+      "threshold": 150,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    }
+  },
+  {
+    "id": "EXT03-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT03-3",
+      "verdict": "no_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    }
+  },
+  {
+    "id": "EXT04-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT04-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    }
+  },
+  {
+    "id": "EXT04-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT04-1",
+      "verdict": "always_conflict",
+      "threshold": 44,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.6
+    }
+  },
+  {
+    "id": "EXT04-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT04-2",
+      "verdict": "conditional_conflict",
+      "threshold": 200,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.6
+    }
+  },
+  {
+    "id": "EXT04-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT04-3",
+      "verdict": "no_conflict",
+      "threshold": 350,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.6
+    }
+  },
+  {
+    "id": "EXT05-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT05-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    }
+  },
+  {
+    "id": "EXT05-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT05-1",
+      "verdict": "always_conflict",
+      "threshold": 0,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 1.2
+    }
+  },
+  {
+    "id": "EXT05-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT05-2",
+      "verdict": "conditional_conflict",
+      "threshold": 45,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 1.2
+    }
+  },
+  {
+    "id": "EXT05-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT05-3",
+      "verdict": "no_conflict",
+      "threshold": 400,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 1.2
+    }
+  },
+  {
+    "id": "EXT06-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT06-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    }
+  },
+  {
+    "id": "EXT06-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT06-1",
+      "verdict": "always_conflict",
+      "threshold": 10,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.032
+    }
+  },
+  {
+    "id": "EXT06-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT06-2",
+      "verdict": "conditional_conflict",
+      "threshold": 180,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.032
+    }
+  },
+  {
+    "id": "EXT06-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "reference": {
+      "id": "EXT06-3",
+      "verdict": "no_conflict",
+      "threshold": 247,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.032
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "direct": {
+    "n": 62,
+    "verdict_correct": 62,
+    "numeric_cases": 48,
+    "threshold_correct": 48,
+    "evidence_correct": 48,
+    "joint_correct": 62
+  },
+  "hybrid": {
+    "n": 62,
+    "verdict_correct": 62,
+    "numeric_cases": 48,
+    "threshold_correct": 48,
+    "evidence_correct": 48,
+    "joint_correct": 62
+  },
+  "scope": "Descriptive totals only; source-family cases are related. A09 and B09 excluded."
+}

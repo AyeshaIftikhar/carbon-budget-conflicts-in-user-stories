@@ -1,0 +1,33 @@
+{
+  "facts": [
+    {
+      "id": "W",
+      "scope": "main",
+      "value": 10000,
+      "period": "day",
+      "uniform": true
+    },
+    {
+      "id": "E",
+      "scope": "main",
+      "value": 0.2,
+      "unit": "Wh",
+      "per": 1
+    },
+    {
+      "id": "C",
+      "scope": "main",
+      "value": 0.8,
+      "unit": "kg",
+      "period": "day",
+      "uniform": true
+    },
+    {
+      "id": "G",
+      "scope": "main",
+      "low": 250,
+      "high": 600,
+      "unit": "g/kWh"
+    }
+  ]
+}

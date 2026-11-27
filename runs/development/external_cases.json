@@ -1,0 +1,464 @@
+[
+  {
+    "id": "EXT01-0",
+    "family": "upload_staged_images",
+    "source_record": "neurohub:11",
+    "scope": "upload_staged_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image files before attaching them to a laboratory record.",
+      "2": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "3": "The public story supplies no daily volume target, energy-per-success bound, or operational carbon cap."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "absent",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT01-1",
+    "family": "upload_staged_images",
+    "source_record": "neurohub:11",
+    "scope": "upload_staged_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image files before attaching them to a laboratory record.",
+      "2": "The deployment must complete at least 1,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.4 Wh per successfully staged image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 12.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT01-2",
+    "family": "upload_staged_images",
+    "source_record": "neurohub:11",
+    "scope": "upload_staged_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image files before attaching them to a laboratory record.",
+      "2": "The deployment must complete at least 1,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.4 Wh per successfully staged image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.032 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT01-3",
+    "family": "upload_staged_images",
+    "source_record": "neurohub:11",
+    "scope": "upload_staged_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image files before attaching them to a laboratory record.",
+      "2": "The deployment must complete at least 1,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.4 Wh per successfully staged image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 100.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT02-0",
+    "family": "attach_image_batch",
+    "source_record": "neurohub:51",
+    "scope": "attach_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to attach a batch of image files to one laboratory record.",
+      "2": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "3": "The public story supplies no daily volume target, energy-per-success bound, or operational carbon cap."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "absent",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT02-1",
+    "family": "attach_image_batch",
+    "source_record": "neurohub:51",
+    "scope": "attach_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to attach a batch of image files to one laboratory record.",
+      "2": "The deployment must complete at least 2,400 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.54 kJ per successfully attached image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.0144 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT02-2",
+    "family": "attach_image_batch",
+    "source_record": "neurohub:51",
+    "scope": "attach_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to attach a batch of image files to one laboratory record.",
+      "2": "The deployment must complete at least 2,400 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.54 kJ per successfully attached image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 43.20 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT02-3",
+    "family": "attach_image_batch",
+    "source_record": "neurohub:51",
+    "scope": "attach_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to attach a batch of image files to one laboratory record.",
+      "2": "The deployment must complete at least 2,400 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.54 kJ per successfully attached image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.08892 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT03-0",
+    "family": "download_image_batch",
+    "source_record": "neurohub:52",
+    "scope": "download_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to download a group of image files from search results.",
+      "2": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "3": "The public story supplies no daily volume target, energy-per-success bound, or operational carbon cap."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "absent",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT03-1",
+    "family": "download_image_batch",
+    "source_record": "neurohub:52",
+    "scope": "download_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to download a group of image files from search results.",
+      "2": "The deployment must complete at least 5,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 80 mWh per successful image download for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 8.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT03-2",
+    "family": "download_image_batch",
+    "source_record": "neurohub:52",
+    "scope": "download_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to download a group of image files from search results.",
+      "2": "The deployment must complete at least 5,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 80 mWh per successful image download for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.06 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT03-3",
+    "family": "download_image_batch",
+    "source_record": "neurohub:52",
+    "scope": "download_image_batch",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a user, I want to download a group of image files from search results.",
+      "2": "The deployment must complete at least 5,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 80 mWh per successful image download for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 120.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT04-0",
+    "family": "annotate_physiology",
+    "source_record": "neurohub:79",
+    "scope": "annotate_physiology",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to add standard descriptive metadata to physiology images.",
+      "2": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "3": "The public story supplies no daily volume target, energy-per-success bound, or operational carbon cap."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "absent",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT04-1",
+    "family": "annotate_physiology",
+    "source_record": "neurohub:79",
+    "scope": "annotate_physiology",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to add standard descriptive metadata to physiology images.",
+      "2": "The deployment must complete at least 600 successful workflow units per day.",
+      "3": "Operational electricity use is at least 3.6 kJ per successfully annotated image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.0264 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT04-2",
+    "family": "annotate_physiology",
+    "source_record": "neurohub:79",
+    "scope": "annotate_physiology",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to add standard descriptive metadata to physiology images.",
+      "2": "The deployment must complete at least 600 successful workflow units per day.",
+      "3": "Operational electricity use is at least 3.6 kJ per successfully annotated image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 120.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT04-3",
+    "family": "annotate_physiology",
+    "source_record": "neurohub:79",
+    "scope": "annotate_physiology",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to add standard descriptive metadata to physiology images.",
+      "2": "The deployment must complete at least 600 successful workflow units per day.",
+      "3": "Operational electricity use is at least 3.6 kJ per successfully annotated image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.21 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT05-0",
+    "family": "search_cell_images",
+    "source_record": "neurohub:82",
+    "scope": "search_cell_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to find cell images using their descriptive metadata.",
+      "2": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "3": "The public story supplies no daily volume target, energy-per-success bound, or operational carbon cap."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "absent",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT05-1",
+    "family": "search_cell_images",
+    "source_record": "neurohub:82",
+    "scope": "search_cell_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to find cell images using their descriptive metadata.",
+      "2": "The deployment must complete at least 12,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.1 kWh per 1,000 successful image searches for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT05-2",
+    "family": "search_cell_images",
+    "source_record": "neurohub:82",
+    "scope": "search_cell_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to find cell images using their descriptive metadata.",
+      "2": "The deployment must complete at least 12,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.1 kWh per 1,000 successful image searches for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.054 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT05-3",
+    "family": "search_cell_images",
+    "source_record": "neurohub:82",
+    "scope": "search_cell_images",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to find cell images using their descriptive metadata.",
+      "2": "The deployment must complete at least 12,000 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.1 kWh per 1,000 successful image searches for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 480.0 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT06-0",
+    "family": "bulk_image_upload",
+    "source_record": "neurohub:93",
+    "scope": "bulk_image_upload",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image folders in batches with little manual work.",
+      "2": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "3": "The public story supplies no daily volume target, energy-per-success bound, or operational carbon cap."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "absent",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT06-1",
+    "family": "bulk_image_upload",
+    "source_record": "neurohub:93",
+    "scope": "bulk_image_upload",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image folders in batches with little manual work.",
+      "2": "The deployment must complete at least 800 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.144 kJ per successfully uploaded image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.00032 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT06-2",
+    "family": "bulk_image_upload",
+    "source_record": "neurohub:93",
+    "scope": "bulk_image_upload",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image folders in batches with little manual work.",
+      "2": "The deployment must complete at least 800 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.144 kJ per successfully uploaded image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 5.760 g CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  },
+  {
+    "id": "EXT06-3",
+    "family": "bulk_image_upload",
+    "source_record": "neurohub:93",
+    "scope": "bulk_image_upload",
+    "context": "All acceptance criteria apply to one hypothetical deployment of this workflow and the same operational electricity boundary. The emissions accounting basis is CO2, matching the NESO grid observations. Each candidate grid intensity is held constant for the modeled daily workload. The grid range summarizes observed conditions, without specifying a daily schedule.",
+    "clauses": {
+      "1": "As a researcher, I want to upload image folders in batches with little manual work.",
+      "2": "The deployment must complete at least 800 successful workflow units per day.",
+      "3": "Operational electricity use is at least 0.144 kJ per successfully uploaded image for this workflow.",
+      "4": "The operational electricity CO2 budget for this deployment must be no more than 0.007904 kg CO2 per day.",
+      "5": "The NESO national actual grid data for 1\u20137 October 2026 span 45\u2013247 g CO2/kWh inclusive.",
+      "6": "The acceptance criteria and energy bound are research scenario assumptions, with no deployment measurements asserted."
+    },
+    "provenance": {
+      "story": "paraphrased public source",
+      "numeric_criteria": "constructed",
+      "grid": "NESO national actual observations, snapshot included"
+    }
+  }
+]

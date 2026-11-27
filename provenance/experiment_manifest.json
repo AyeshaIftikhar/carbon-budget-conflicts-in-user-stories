@@ -1,0 +1,99 @@
+{
+  "environment": "ChatGPT Codex default model configuration",
+  "exact_model_snapshot": null,
+  "decoding_settings": null,
+  "parameter_availability": "Not exposed to the study; no version equivalence across sets asserted",
+  "prediction_reference_access": "Reference labels withheld from prediction sessions",
+  "source_audit": "Separate AI agent checked text, arithmetic, source mappings; no human annotation",
+  "external_development": "Unit wording corrected after independent audit. First trial retained in runs/development. Final trial reused condition-specific sessions with prior context. No checker change.",
+  "scoring": "Per-set comparisons; A09 and B09 excluded from primary scoring and retained for interpretation sensitivity",
+  "records": [
+    {
+      "set": "initial",
+      "files": [
+        {
+          "path": "data/cases.json",
+          "sha256": "3ad147ebc5b3a6195b8104930d54dea725ad3129d5f1e7d1d8ee4b7f7946c5a6"
+        },
+        {
+          "path": "data/reference.json",
+          "sha256": "0ac406bce805cfd58e7d4b814e7356fb2a2e34bc50b73085e76358ff48b07558"
+        },
+        {
+          "path": "baseline_prompt.md",
+          "sha256": "98d068f9011fe87dbc3d049e4cd83018f2fc896ca5e5f270c915aa63ea1fc89a"
+        },
+        {
+          "path": "extraction_prompt.md",
+          "sha256": "17b4e4f0e841bc245decf51bf314e426d7efa7583265f23efa3a753be1c24365"
+        },
+        {
+          "path": "runs/direct.json",
+          "sha256": "d0d7b926218975b514bde0d1253b94b654e74fa435abb23dc30bbd349d90e0ca"
+        },
+        {
+          "path": "runs/extracted.json",
+          "sha256": "16e5414dd62ba43b32f29ab5660d71ac8a57d335cb6038dbfe1c1f326bc65117"
+        }
+      ]
+    },
+    {
+      "set": "stress",
+      "files": [
+        {
+          "path": "data/stress_cases.json",
+          "sha256": "b83f6117a00ce4a34bd7b778512d2c005e3c9de0eefef411ad8cff3137b6dc7a"
+        },
+        {
+          "path": "data/stress_reference.json",
+          "sha256": "0d459972e9f1e0135fa6daf2fe47892ffb90c1e4d39743fc66ef9ce67c3eaebf"
+        },
+        {
+          "path": "stress_direct_prompt.md",
+          "sha256": "a352b401b7617f8b60a2e94e2acb587d109ab2c723a0de05a2f8ce7aaaf6d3b4"
+        },
+        {
+          "path": "stress_extract_prompt.md",
+          "sha256": "3dc28284e208cd791a9f82d79f50714a425cc5e7b9fa00adb0d1bb05f12d9eda"
+        },
+        {
+          "path": "runs/stress_direct.json",
+          "sha256": "ff5d378c62d63844043da3faf018d6693e746877a0a7a5fb526c37d34fda32e6"
+        },
+        {
+          "path": "runs/stress_extracted.json",
+          "sha256": "1cca56fc080eaf17d821dbe66f0531dac28717593a80c791fa2afeacf0d5b9ab"
+        }
+      ]
+    },
+    {
+      "set": "external_final",
+      "files": [
+        {
+          "path": "data/external/cases.json",
+          "sha256": "383c9b730bf4394d7fae721c90faf26220eed8ee2a09f92a992f0f93677633fe"
+        },
+        {
+          "path": "data/external/reference.json",
+          "sha256": "c1dafdd2cb2030b5c99a4000865909ecc8596d5f3232b97f0af9217293f9fcda"
+        },
+        {
+          "path": "external_direct_prompt.md",
+          "sha256": "f4f22f29fb460d7112476b68bdacb6389e5745f1c3e9e9112dbe4d98c2a3f730"
+        },
+        {
+          "path": "external_extract_prompt.md",
+          "sha256": "491cc87f33f4d70c29aff706f2955f4eb76c5cb9c26c331299ec42a2b0cd5f49"
+        },
+        {
+          "path": "runs/external_direct.json",
+          "sha256": "eca31d675274f81bfd30b1c553612b0a412c32e2b1b451aef0d2ba979394accc"
+        },
+        {
+          "path": "runs/external_extracted.json",
+          "sha256": "243003c1b16026aaef73f98d27ebe61bbda9fe9dab2dc7eac9ec696781ea9954"
+        }
+      ]
+    }
+  ]
+}

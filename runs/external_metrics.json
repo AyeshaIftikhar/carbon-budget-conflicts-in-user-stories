@@ -1,0 +1,556 @@
+{
+  "direct": {
+    "n": 24,
+    "verdict_correct": 24,
+    "macro_f1": 1.0,
+    "numeric_cases": 18,
+    "threshold_correct": 18,
+    "evidence_correct": 18,
+    "joint_correct": 24,
+    "confusion": {
+      "conditional_conflict": {
+        "conditional_conflict": 6,
+        "always_conflict": 0,
+        "no_conflict": 0,
+        "insufficient_information": 0
+      },
+      "always_conflict": {
+        "conditional_conflict": 0,
+        "always_conflict": 6,
+        "no_conflict": 0,
+        "insufficient_information": 0
+      },
+      "no_conflict": {
+        "conditional_conflict": 0,
+        "always_conflict": 0,
+        "no_conflict": 6,
+        "insufficient_information": 0
+      },
+      "insufficient_information": {
+        "conditional_conflict": 0,
+        "always_conflict": 0,
+        "no_conflict": 0,
+        "insufficient_information": 6
+      }
+    },
+    "cases": [
+      {
+        "id": "EXT01-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT01-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 30,
+        "threshold_predicted": 30,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT01-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 80,
+        "threshold_predicted": 80,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT01-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 250,
+        "threshold_predicted": 250,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 40,
+        "threshold_predicted": 40,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 120,
+        "threshold_predicted": 120,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 247,
+        "threshold_predicted": 247,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 20,
+        "threshold_predicted": 20,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 150,
+        "threshold_predicted": 150,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 300,
+        "threshold_predicted": 300,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 44,
+        "threshold_predicted": 44,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 200,
+        "threshold_predicted": 200,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 350,
+        "threshold_predicted": 350,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 0,
+        "threshold_predicted": 0,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 45,
+        "threshold_predicted": 45,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 400,
+        "threshold_predicted": 400,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 10,
+        "threshold_predicted": 10,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 180,
+        "threshold_predicted": 180,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 247,
+        "threshold_predicted": 247,
+        "threshold_ok": true,
+        "evidence_ok": true
+      }
+    ]
+  },
+  "hybrid": {
+    "n": 24,
+    "verdict_correct": 24,
+    "macro_f1": 1.0,
+    "numeric_cases": 18,
+    "threshold_correct": 18,
+    "evidence_correct": 18,
+    "joint_correct": 24,
+    "confusion": {
+      "conditional_conflict": {
+        "conditional_conflict": 6,
+        "always_conflict": 0,
+        "no_conflict": 0,
+        "insufficient_information": 0
+      },
+      "always_conflict": {
+        "conditional_conflict": 0,
+        "always_conflict": 6,
+        "no_conflict": 0,
+        "insufficient_information": 0
+      },
+      "no_conflict": {
+        "conditional_conflict": 0,
+        "always_conflict": 0,
+        "no_conflict": 6,
+        "insufficient_information": 0
+      },
+      "insufficient_information": {
+        "conditional_conflict": 0,
+        "always_conflict": 0,
+        "no_conflict": 0,
+        "insufficient_information": 6
+      }
+    },
+    "cases": [
+      {
+        "id": "EXT01-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT01-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 30,
+        "threshold_predicted": "30",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT01-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 80,
+        "threshold_predicted": "80",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT01-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 250,
+        "threshold_predicted": "250",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 40,
+        "threshold_predicted": "40",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 120,
+        "threshold_predicted": "120",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT02-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 247,
+        "threshold_predicted": "247",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 20,
+        "threshold_predicted": "20",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 150,
+        "threshold_predicted": "150",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT03-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 300,
+        "threshold_predicted": "300",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 44,
+        "threshold_predicted": "44",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 200,
+        "threshold_predicted": "200",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT04-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 350,
+        "threshold_predicted": "350",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 0,
+        "threshold_predicted": "0",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 45,
+        "threshold_predicted": "45",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT05-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 400,
+        "threshold_predicted": "400",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-0",
+        "expected": "insufficient_information",
+        "predicted": "insufficient_information",
+        "verdict_ok": true,
+        "threshold_expected": null,
+        "threshold_predicted": null,
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-1",
+        "expected": "always_conflict",
+        "predicted": "always_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 10,
+        "threshold_predicted": "10",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-2",
+        "expected": "conditional_conflict",
+        "predicted": "conditional_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 180,
+        "threshold_predicted": "180",
+        "threshold_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "id": "EXT06-3",
+        "expected": "no_conflict",
+        "predicted": "no_conflict",
+        "verdict_ok": true,
+        "threshold_expected": 247,
+        "threshold_predicted": "247",
+        "threshold_ok": true,
+        "evidence_ok": true
+      }
+    ]
+  }
+}

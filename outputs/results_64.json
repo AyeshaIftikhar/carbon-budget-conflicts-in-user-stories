@@ -1,0 +1,3770 @@
+[
+  {
+    "id": "A01",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A01",
+      "verdict": "conditional_conflict",
+      "threshold": 400,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A01",
+      "verdict": "conditional_conflict",
+      "threshold": 400,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A01",
+      "verdict": "conditional_conflict",
+      "threshold": "400",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "2",
+      "cap_g_per_day": "800",
+      "grid_low_g_per_kwh": "250",
+      "grid_high_g_per_kwh": "600"
+    },
+    "direct_score": {
+      "id": "A01",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": 400,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A01",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": "400",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A02",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A02",
+      "verdict": "no_conflict",
+      "threshold": 400,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A02",
+      "verdict": "no_conflict",
+      "threshold": 400,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A02",
+      "verdict": "no_conflict",
+      "threshold": "400",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "2",
+      "cap_g_per_day": "800",
+      "grid_low_g_per_kwh": "200",
+      "grid_high_g_per_kwh": "400"
+    },
+    "direct_score": {
+      "id": "A02",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": 400,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A02",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": "400",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A03",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A03",
+      "verdict": "always_conflict",
+      "threshold": 200,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A03",
+      "verdict": "always_conflict",
+      "threshold": 200,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A03",
+      "verdict": "always_conflict",
+      "threshold": "200",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "5",
+      "cap_g_per_day": "1000",
+      "grid_low_g_per_kwh": "300",
+      "grid_high_g_per_kwh": "500"
+    },
+    "direct_score": {
+      "id": "A03",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 200,
+      "threshold_predicted": 200,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A03",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 200,
+      "threshold_predicted": "200",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A04",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A04",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "A04",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "A04",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "incompatible_scopes"
+    },
+    "direct_score": {
+      "id": "A04",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A04",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A05",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "A05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "A05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "A05",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A05",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A06",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A06",
+      "verdict": "conditional_conflict",
+      "threshold": 500,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A06",
+      "verdict": "conditional_conflict",
+      "threshold": 500,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A06",
+      "verdict": "conditional_conflict",
+      "threshold": "500",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "6/5",
+      "cap_g_per_day": "600",
+      "grid_low_g_per_kwh": "300",
+      "grid_high_g_per_kwh": "700"
+    },
+    "direct_score": {
+      "id": "A06",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": 500,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A06",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": "500",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A07",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A07",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A07",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A07",
+      "verdict": "no_conflict",
+      "threshold": "600",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "3/10",
+      "cap_g_per_day": "180",
+      "grid_low_g_per_kwh": "100",
+      "grid_high_g_per_kwh": "600"
+    },
+    "direct_score": {
+      "id": "A07",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": 600,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A07",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": "600",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A08",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A08",
+      "verdict": "always_conflict",
+      "threshold": 250,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A08",
+      "verdict": "always_conflict",
+      "threshold": 250,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A08",
+      "verdict": "always_conflict",
+      "threshold": "250",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "2",
+      "cap_g_per_day": "500",
+      "grid_low_g_per_kwh": "260",
+      "grid_high_g_per_kwh": "420"
+    },
+    "direct_score": {
+      "id": "A08",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": 250,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A08",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": "250",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A09",
+    "dataset": "synthetic_initial",
+    "primary_analysis": false,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "A09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "A09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "A09",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A09",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A10",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A10",
+      "verdict": "conditional_conflict",
+      "threshold": 450,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A10",
+      "verdict": "conditional_conflict",
+      "threshold": 450,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A10",
+      "verdict": "conditional_conflict",
+      "threshold": "450",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "2",
+      "cap_g_per_day": "900",
+      "grid_low_g_per_kwh": "400",
+      "grid_high_g_per_kwh": "550"
+    },
+    "direct_score": {
+      "id": "A10",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 450,
+      "threshold_predicted": 450,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A10",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 450,
+      "threshold_predicted": "450",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A11",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A11",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A11",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A11",
+      "verdict": "no_conflict",
+      "threshold": "600",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "48/25",
+      "cap_g_per_day": "1152",
+      "grid_low_g_per_kwh": "0",
+      "grid_high_g_per_kwh": "500"
+    },
+    "direct_score": {
+      "id": "A11",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": 600,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A11",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": "600",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A12",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A12",
+      "verdict": "always_conflict",
+      "threshold": "1000/3",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A12",
+      "verdict": "always_conflict",
+      "threshold": 333.3333333333333,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A12",
+      "verdict": "always_conflict",
+      "threshold": "1000/3",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "9/5",
+      "cap_g_per_day": "600",
+      "grid_low_g_per_kwh": "400",
+      "grid_high_g_per_kwh": "700"
+    },
+    "direct_score": {
+      "id": "A12",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": "1000/3",
+      "threshold_predicted": 333.3333333333333,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A12",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": "1000/3",
+      "threshold_predicted": "1000/3",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A13",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "A13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "A13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "A13",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A13",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A14",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A14",
+      "verdict": "conditional_conflict",
+      "threshold": 560,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A14",
+      "verdict": "conditional_conflict",
+      "threshold": 560,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A14",
+      "verdict": "conditional_conflict",
+      "threshold": "560",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "5/4",
+      "cap_g_per_day": "700",
+      "grid_low_g_per_kwh": "300",
+      "grid_high_g_per_kwh": "600"
+    },
+    "direct_score": {
+      "id": "A14",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 560,
+      "threshold_predicted": 560,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A14",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 560,
+      "threshold_predicted": "560",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A15",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A15",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A15",
+      "verdict": "no_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A15",
+      "verdict": "no_conflict",
+      "threshold": "600",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "6/5",
+      "cap_g_per_day": "720",
+      "grid_low_g_per_kwh": "350",
+      "grid_high_g_per_kwh": "600"
+    },
+    "direct_score": {
+      "id": "A15",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": 600,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A15",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": "600",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A16",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A16",
+      "verdict": "always_conflict",
+      "threshold": 200,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A16",
+      "verdict": "always_conflict",
+      "threshold": 200,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A16",
+      "verdict": "always_conflict",
+      "threshold": "200",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "4",
+      "cap_g_per_day": "800",
+      "grid_low_g_per_kwh": "201",
+      "grid_high_g_per_kwh": "450"
+    },
+    "direct_score": {
+      "id": "A16",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 200,
+      "threshold_predicted": 200,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A16",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 200,
+      "threshold_predicted": "200",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A17",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A17",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "A17",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "A17",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "A17",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A17",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A18",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A18",
+      "verdict": "conditional_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A18",
+      "verdict": "conditional_conflict",
+      "threshold": 600,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A18",
+      "verdict": "conditional_conflict",
+      "threshold": "600",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "3/2",
+      "cap_g_per_day": "900",
+      "grid_low_g_per_kwh": "500",
+      "grid_high_g_per_kwh": "750"
+    },
+    "direct_score": {
+      "id": "A18",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": 600,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A18",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 600,
+      "threshold_predicted": "600",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A19",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A19",
+      "verdict": "no_conflict",
+      "threshold": 500,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A19",
+      "verdict": "no_conflict",
+      "threshold": 500,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A19",
+      "verdict": "no_conflict",
+      "threshold": "500",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "11/10",
+      "cap_g_per_day": "550",
+      "grid_low_g_per_kwh": "100",
+      "grid_high_g_per_kwh": "500"
+    },
+    "direct_score": {
+      "id": "A19",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": 500,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A19",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": "500",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A20",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A20",
+      "verdict": "always_conflict",
+      "threshold": 225,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A20",
+      "verdict": "always_conflict",
+      "threshold": 225,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A20",
+      "verdict": "always_conflict",
+      "threshold": "225",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "4",
+      "cap_g_per_day": "900",
+      "grid_low_g_per_kwh": "240",
+      "grid_high_g_per_kwh": "900"
+    },
+    "direct_score": {
+      "id": "A20",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 225,
+      "threshold_predicted": 225,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A20",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 225,
+      "threshold_predicted": "225",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A21",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A21",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "A21",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "A21",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "A21",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A21",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A22",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A22",
+      "verdict": "conditional_conflict",
+      "threshold": 350,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A22",
+      "verdict": "conditional_conflict",
+      "threshold": 350,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A22",
+      "verdict": "conditional_conflict",
+      "threshold": "350",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "9/5",
+      "cap_g_per_day": "630",
+      "grid_low_g_per_kwh": "350",
+      "grid_high_g_per_kwh": "500"
+    },
+    "direct_score": {
+      "id": "A22",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 350,
+      "threshold_predicted": 350,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A22",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 350,
+      "threshold_predicted": "350",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A23",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A23",
+      "verdict": "no_conflict",
+      "threshold": 300,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A23",
+      "verdict": "no_conflict",
+      "threshold": 300,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A23",
+      "verdict": "no_conflict",
+      "threshold": "300",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "1/2",
+      "cap_g_per_day": "150",
+      "grid_low_g_per_kwh": "100",
+      "grid_high_g_per_kwh": "300"
+    },
+    "direct_score": {
+      "id": "A23",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": 300,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A23",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": "300",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "A24",
+    "dataset": "synthetic_initial",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "A24",
+      "verdict": "always_conflict",
+      "threshold": 250,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "direct": {
+      "id": "A24",
+      "verdict": "always_conflict",
+      "threshold": 250,
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ]
+    },
+    "hybrid": {
+      "id": "A24",
+      "verdict": "always_conflict",
+      "threshold": "250",
+      "evidence": [
+        "W",
+        "E",
+        "C",
+        "G"
+      ],
+      "minimum_kwh_per_day": "4",
+      "cap_g_per_day": "1000",
+      "grid_low_g_per_kwh": "260",
+      "grid_high_g_per_kwh": "610"
+    },
+    "direct_score": {
+      "id": "A24",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": 250,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "A24",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": "250",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B01",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B01",
+      "verdict": "conditional_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "direct": {
+      "id": "B01",
+      "verdict": "conditional_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "B01",
+      "verdict": "conditional_conflict",
+      "threshold": "300",
+      "evidence": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "minimum_kwh_per_day": "3",
+      "cap_g_per_day": "900",
+      "grid_low_g_per_kwh": "200",
+      "grid_high_g_per_kwh": "450"
+    },
+    "direct_score": {
+      "id": "B01",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": 300,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B01",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": "300",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B02",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B02",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "B02",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "B02",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "B02",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B02",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B03",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B03",
+      "verdict": "conditional_conflict",
+      "threshold": 250,
+      "evidence": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "direct": {
+      "id": "B03",
+      "verdict": "conditional_conflict",
+      "threshold": 250,
+      "evidence": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "B03",
+      "verdict": "conditional_conflict",
+      "threshold": "250",
+      "evidence": [
+        "3",
+        "4",
+        "1",
+        "5"
+      ],
+      "minimum_kwh_per_day": "9/5",
+      "cap_g_per_day": "450",
+      "grid_low_g_per_kwh": "250",
+      "grid_high_g_per_kwh": "550"
+    },
+    "direct_score": {
+      "id": "B03",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": 250,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B03",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": "250",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B04",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B04",
+      "verdict": "no_conflict",
+      "threshold": 552,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "direct": {
+      "id": "B04",
+      "verdict": "no_conflict",
+      "threshold": 552,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "B04",
+      "verdict": "no_conflict",
+      "threshold": "552",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "1",
+      "cap_g_per_day": "552",
+      "grid_low_g_per_kwh": "250",
+      "grid_high_g_per_kwh": "552"
+    },
+    "direct_score": {
+      "id": "B04",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 552,
+      "threshold_predicted": 552,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B04",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 552,
+      "threshold_predicted": "552",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B05",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "B05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "B05",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "B05",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B05",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B06",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B06",
+      "verdict": "no_conflict",
+      "threshold": 700,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "direct": {
+      "id": "B06",
+      "verdict": "no_conflict",
+      "threshold": 700,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "B06",
+      "verdict": "no_conflict",
+      "threshold": "700",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "9/5",
+      "cap_g_per_day": "1260",
+      "grid_low_g_per_kwh": "690",
+      "grid_high_g_per_kwh": "700"
+    },
+    "direct_score": {
+      "id": "B06",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 700,
+      "threshold_predicted": 700,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B06",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 700,
+      "threshold_predicted": "700",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B07",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B07",
+      "verdict": "always_conflict",
+      "threshold": 500,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "direct": {
+      "id": "B07",
+      "verdict": "always_conflict",
+      "threshold": 500,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hybrid": {
+      "id": "B07",
+      "verdict": "always_conflict",
+      "threshold": "500",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "minimum_kwh_per_day": "1",
+      "cap_g_per_day": "500",
+      "grid_low_g_per_kwh": "501",
+      "grid_high_g_per_kwh": "700"
+    },
+    "direct_score": {
+      "id": "B07",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": 500,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B07",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": "500",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B08",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B08",
+      "verdict": "conditional_conflict",
+      "threshold": 400,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    "direct": {
+      "id": "B08",
+      "verdict": "conditional_conflict",
+      "threshold": 400,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "B08",
+      "verdict": "conditional_conflict",
+      "threshold": "400",
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "minimum_kwh_per_day": "14/5",
+      "cap_g_per_day": "1120",
+      "grid_low_g_per_kwh": "380",
+      "grid_high_g_per_kwh": "450"
+    },
+    "direct_score": {
+      "id": "B08",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": 400,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B08",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": "400",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B09",
+    "dataset": "synthetic_stress",
+    "primary_analysis": false,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "B09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "B09",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "B09",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B09",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B10",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B10",
+      "verdict": "conditional_conflict",
+      "threshold": "1250/3",
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "direct": {
+      "id": "B10",
+      "verdict": "conditional_conflict",
+      "threshold": 416.6666666666667,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hybrid": {
+      "id": "B10",
+      "verdict": "conditional_conflict",
+      "threshold": "1250/3",
+      "evidence": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "minimum_kwh_per_day": "9/5",
+      "cap_g_per_day": "750",
+      "grid_low_g_per_kwh": "300",
+      "grid_high_g_per_kwh": "700"
+    },
+    "direct_score": {
+      "id": "B10",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": "1250/3",
+      "threshold_predicted": 416.6666666666667,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B10",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": "1250/3",
+      "threshold_predicted": "1250/3",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B11",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B11",
+      "verdict": "always_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "direct": {
+      "id": "B11",
+      "verdict": "always_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "B11",
+      "verdict": "always_conflict",
+      "threshold": "300",
+      "evidence": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "minimum_kwh_per_day": "12/5",
+      "cap_g_per_day": "720",
+      "grid_low_g_per_kwh": "301",
+      "grid_high_g_per_kwh": "420"
+    },
+    "direct_score": {
+      "id": "B11",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": 300,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B11",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": "300",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B12",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B12",
+      "verdict": "no_conflict",
+      "threshold": 350,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "direct": {
+      "id": "B12",
+      "verdict": "no_conflict",
+      "threshold": 350,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hybrid": {
+      "id": "B12",
+      "verdict": "no_conflict",
+      "threshold": "350",
+      "evidence": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "minimum_kwh_per_day": "6/5",
+      "cap_g_per_day": "420",
+      "grid_low_g_per_kwh": "300",
+      "grid_high_g_per_kwh": "350"
+    },
+    "direct_score": {
+      "id": "B12",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 350,
+      "threshold_predicted": 350,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B12",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 350,
+      "threshold_predicted": "350",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B13",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "direct": {
+      "id": "B13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "B13",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "B13",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B13",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B14",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B14",
+      "verdict": "conditional_conflict",
+      "threshold": 250,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "direct": {
+      "id": "B14",
+      "verdict": "conditional_conflict",
+      "threshold": 250,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hybrid": {
+      "id": "B14",
+      "verdict": "conditional_conflict",
+      "threshold": "250",
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "minimum_kwh_per_day": "2",
+      "cap_g_per_day": "500",
+      "grid_low_g_per_kwh": "250",
+      "grid_high_g_per_kwh": "400"
+    },
+    "direct_score": {
+      "id": "B14",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": 250,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B14",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": "250",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B15",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B15",
+      "verdict": "no_conflict",
+      "threshold": 500,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "direct": {
+      "id": "B15",
+      "verdict": "no_conflict",
+      "threshold": 500,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hybrid": {
+      "id": "B15",
+      "verdict": "no_conflict",
+      "threshold": "500",
+      "evidence": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "minimum_kwh_per_day": "1",
+      "cap_g_per_day": "500",
+      "grid_low_g_per_kwh": "200",
+      "grid_high_g_per_kwh": "500"
+    },
+    "direct_score": {
+      "id": "B15",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": 500,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B15",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 500,
+      "threshold_predicted": "500",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "B16",
+    "dataset": "synthetic_stress",
+    "primary_analysis": true,
+    "accounting_basis": "CO2e",
+    "expected": {
+      "id": "B16",
+      "verdict": "always_conflict",
+      "threshold": 400,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "direct": {
+      "id": "B16",
+      "verdict": "always_conflict",
+      "threshold": 400,
+      "evidence": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "hybrid": {
+      "id": "B16",
+      "verdict": "always_conflict",
+      "threshold": "400",
+      "evidence": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "minimum_kwh_per_day": "3/4",
+      "cap_g_per_day": "300",
+      "grid_low_g_per_kwh": "401",
+      "grid_high_g_per_kwh": "550"
+    },
+    "direct_score": {
+      "id": "B16",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": 400,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "B16",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": "400",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT01-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT01-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    },
+    "direct": {
+      "id": "EXT01-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "EXT01-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "EXT01-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT01-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT01-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT01-1",
+      "verdict": "always_conflict",
+      "threshold": 30,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    },
+    "direct": {
+      "id": "EXT01-1",
+      "verdict": "always_conflict",
+      "threshold": 30,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT01-1",
+      "verdict": "always_conflict",
+      "threshold": "30",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "2/5",
+      "cap_g_per_day": "12",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT01-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 30,
+      "threshold_predicted": 30,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT01-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 30,
+      "threshold_predicted": "30",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT01-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT01-2",
+      "verdict": "conditional_conflict",
+      "threshold": 80,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    },
+    "direct": {
+      "id": "EXT01-2",
+      "verdict": "conditional_conflict",
+      "threshold": 80,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT01-2",
+      "verdict": "conditional_conflict",
+      "threshold": "80",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "2/5",
+      "cap_g_per_day": "32",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT01-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 80,
+      "threshold_predicted": 80,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT01-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 80,
+      "threshold_predicted": "80",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT01-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT01-3",
+      "verdict": "no_conflict",
+      "threshold": 250,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    },
+    "direct": {
+      "id": "EXT01-3",
+      "verdict": "no_conflict",
+      "threshold": 250,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT01-3",
+      "verdict": "no_conflict",
+      "threshold": "250",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "2/5",
+      "cap_g_per_day": "100",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT01-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": 250,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT01-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 250,
+      "threshold_predicted": "250",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT02-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT02-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    },
+    "direct": {
+      "id": "EXT02-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "EXT02-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "EXT02-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT02-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT02-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT02-1",
+      "verdict": "always_conflict",
+      "threshold": 40,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.36
+    },
+    "direct": {
+      "id": "EXT02-1",
+      "verdict": "always_conflict",
+      "threshold": 40,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT02-1",
+      "verdict": "always_conflict",
+      "threshold": "40",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "9/25",
+      "cap_g_per_day": "72/5",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT02-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 40,
+      "threshold_predicted": 40,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT02-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 40,
+      "threshold_predicted": "40",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT02-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT02-2",
+      "verdict": "conditional_conflict",
+      "threshold": 120,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.36
+    },
+    "direct": {
+      "id": "EXT02-2",
+      "verdict": "conditional_conflict",
+      "threshold": 120,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT02-2",
+      "verdict": "conditional_conflict",
+      "threshold": "120",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "9/25",
+      "cap_g_per_day": "216/5",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT02-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 120,
+      "threshold_predicted": 120,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT02-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 120,
+      "threshold_predicted": "120",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT02-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT02-3",
+      "verdict": "no_conflict",
+      "threshold": 247,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.36
+    },
+    "direct": {
+      "id": "EXT02-3",
+      "verdict": "no_conflict",
+      "threshold": 247,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT02-3",
+      "verdict": "no_conflict",
+      "threshold": "247",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "9/25",
+      "cap_g_per_day": "2223/25",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT02-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 247,
+      "threshold_predicted": 247,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT02-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 247,
+      "threshold_predicted": "247",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT03-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT03-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    },
+    "direct": {
+      "id": "EXT03-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "EXT03-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "EXT03-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT03-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT03-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT03-1",
+      "verdict": "always_conflict",
+      "threshold": 20,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    },
+    "direct": {
+      "id": "EXT03-1",
+      "verdict": "always_conflict",
+      "threshold": 20,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT03-1",
+      "verdict": "always_conflict",
+      "threshold": "20",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "2/5",
+      "cap_g_per_day": "8",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT03-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 20,
+      "threshold_predicted": 20,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT03-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 20,
+      "threshold_predicted": "20",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT03-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT03-2",
+      "verdict": "conditional_conflict",
+      "threshold": 150,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    },
+    "direct": {
+      "id": "EXT03-2",
+      "verdict": "conditional_conflict",
+      "threshold": 150,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT03-2",
+      "verdict": "conditional_conflict",
+      "threshold": "150",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "2/5",
+      "cap_g_per_day": "60",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT03-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 150,
+      "threshold_predicted": 150,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT03-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 150,
+      "threshold_predicted": "150",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT03-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT03-3",
+      "verdict": "no_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.4
+    },
+    "direct": {
+      "id": "EXT03-3",
+      "verdict": "no_conflict",
+      "threshold": 300,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT03-3",
+      "verdict": "no_conflict",
+      "threshold": "300",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "2/5",
+      "cap_g_per_day": "120",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT03-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": 300,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT03-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 300,
+      "threshold_predicted": "300",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT04-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT04-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    },
+    "direct": {
+      "id": "EXT04-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "EXT04-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "EXT04-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT04-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT04-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT04-1",
+      "verdict": "always_conflict",
+      "threshold": 44,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.6
+    },
+    "direct": {
+      "id": "EXT04-1",
+      "verdict": "always_conflict",
+      "threshold": 44,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT04-1",
+      "verdict": "always_conflict",
+      "threshold": "44",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "3/5",
+      "cap_g_per_day": "132/5",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT04-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 44,
+      "threshold_predicted": 44,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT04-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 44,
+      "threshold_predicted": "44",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT04-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT04-2",
+      "verdict": "conditional_conflict",
+      "threshold": 200,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.6
+    },
+    "direct": {
+      "id": "EXT04-2",
+      "verdict": "conditional_conflict",
+      "threshold": 200,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT04-2",
+      "verdict": "conditional_conflict",
+      "threshold": "200",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "3/5",
+      "cap_g_per_day": "120",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT04-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 200,
+      "threshold_predicted": 200,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT04-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 200,
+      "threshold_predicted": "200",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT04-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT04-3",
+      "verdict": "no_conflict",
+      "threshold": 350,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.6
+    },
+    "direct": {
+      "id": "EXT04-3",
+      "verdict": "no_conflict",
+      "threshold": 350,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT04-3",
+      "verdict": "no_conflict",
+      "threshold": "350",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "3/5",
+      "cap_g_per_day": "210",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT04-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 350,
+      "threshold_predicted": 350,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT04-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 350,
+      "threshold_predicted": "350",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT05-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT05-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    },
+    "direct": {
+      "id": "EXT05-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "EXT05-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "EXT05-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT05-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT05-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT05-1",
+      "verdict": "always_conflict",
+      "threshold": 0,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 1.2
+    },
+    "direct": {
+      "id": "EXT05-1",
+      "verdict": "always_conflict",
+      "threshold": 0,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT05-1",
+      "verdict": "always_conflict",
+      "threshold": "0",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "6/5",
+      "cap_g_per_day": "0",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT05-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 0,
+      "threshold_predicted": 0,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT05-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 0,
+      "threshold_predicted": "0",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT05-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT05-2",
+      "verdict": "conditional_conflict",
+      "threshold": 45,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 1.2
+    },
+    "direct": {
+      "id": "EXT05-2",
+      "verdict": "conditional_conflict",
+      "threshold": 45,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT05-2",
+      "verdict": "conditional_conflict",
+      "threshold": "45",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "6/5",
+      "cap_g_per_day": "54",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT05-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 45,
+      "threshold_predicted": 45,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT05-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 45,
+      "threshold_predicted": "45",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT05-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT05-3",
+      "verdict": "no_conflict",
+      "threshold": 400,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 1.2
+    },
+    "direct": {
+      "id": "EXT05-3",
+      "verdict": "no_conflict",
+      "threshold": 400,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT05-3",
+      "verdict": "no_conflict",
+      "threshold": "400",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "6/5",
+      "cap_g_per_day": "480",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT05-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": 400,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT05-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 400,
+      "threshold_predicted": "400",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT06-0",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT06-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "minimum_kwh_per_day": null
+    },
+    "direct": {
+      "id": "EXT06-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null
+    },
+    "hybrid": {
+      "id": "EXT06-0",
+      "verdict": "insufficient_information",
+      "threshold": null,
+      "evidence": null,
+      "reason": "missing_or_duplicate_clauses"
+    },
+    "direct_score": {
+      "id": "EXT06-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT06-0",
+      "expected": "insufficient_information",
+      "predicted": "insufficient_information",
+      "verdict_ok": true,
+      "threshold_expected": null,
+      "threshold_predicted": null,
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT06-1",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT06-1",
+      "verdict": "always_conflict",
+      "threshold": 10,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.032
+    },
+    "direct": {
+      "id": "EXT06-1",
+      "verdict": "always_conflict",
+      "threshold": 10,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT06-1",
+      "verdict": "always_conflict",
+      "threshold": "10",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "4/125",
+      "cap_g_per_day": "8/25",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT06-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 10,
+      "threshold_predicted": 10,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT06-1",
+      "expected": "always_conflict",
+      "predicted": "always_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 10,
+      "threshold_predicted": "10",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT06-2",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT06-2",
+      "verdict": "conditional_conflict",
+      "threshold": 180,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.032
+    },
+    "direct": {
+      "id": "EXT06-2",
+      "verdict": "conditional_conflict",
+      "threshold": 180,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT06-2",
+      "verdict": "conditional_conflict",
+      "threshold": "180",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "4/125",
+      "cap_g_per_day": "144/25",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT06-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 180,
+      "threshold_predicted": 180,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT06-2",
+      "expected": "conditional_conflict",
+      "predicted": "conditional_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 180,
+      "threshold_predicted": "180",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  },
+  {
+    "id": "EXT06-3",
+    "dataset": "source_derived_augmented",
+    "primary_analysis": true,
+    "accounting_basis": "CO2",
+    "expected": {
+      "id": "EXT06-3",
+      "verdict": "no_conflict",
+      "threshold": 247,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": 0.032
+    },
+    "direct": {
+      "id": "EXT06-3",
+      "verdict": "no_conflict",
+      "threshold": 247,
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "hybrid": {
+      "id": "EXT06-3",
+      "verdict": "no_conflict",
+      "threshold": "247",
+      "evidence": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "minimum_kwh_per_day": "4/125",
+      "cap_g_per_day": "988/125",
+      "grid_low_g_per_kwh": "45",
+      "grid_high_g_per_kwh": "247"
+    },
+    "direct_score": {
+      "id": "EXT06-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 247,
+      "threshold_predicted": 247,
+      "threshold_ok": true,
+      "evidence_ok": true
+    },
+    "hybrid_score": {
+      "id": "EXT06-3",
+      "expected": "no_conflict",
+      "predicted": "no_conflict",
+      "verdict_ok": true,
+      "threshold_expected": 247,
+      "threshold_predicted": "247",
+      "threshold_ok": true,
+      "evidence_ok": true
+    }
+  }
+]

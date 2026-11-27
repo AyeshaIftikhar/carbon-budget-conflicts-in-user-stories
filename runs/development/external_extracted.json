@@ -1,0 +1,764 @@
+[
+  {
+    "id": "EXT01-0",
+    "facts": [
+      {
+        "id": "G",
+        "source": "2",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT01-1",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 1000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.4,
+        "unit": "Wh",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 12.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT01-2",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 1000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.4,
+        "unit": "Wh",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.032,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT01-3",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 1000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.4,
+        "unit": "Wh",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 100.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT02-0",
+    "facts": [
+      {
+        "id": "G",
+        "source": "2",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT02-1",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 2400,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.54,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.0144,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT02-2",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 2400,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.54,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 43.20,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT02-3",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 2400,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.54,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.08892,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT03-0",
+    "facts": [
+      {
+        "id": "G",
+        "source": "2",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT03-1",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 5000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 80,
+        "unit": "mWh",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 8.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT03-2",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 5000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 80,
+        "unit": "mWh",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.06,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT03-3",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 5000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 80,
+        "unit": "mWh",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 120.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT04-0",
+    "facts": [
+      {
+        "id": "G",
+        "source": "2",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT04-1",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 600,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 3.6,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.0264,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT04-2",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 600,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 3.6,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 120.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT04-3",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 600,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 3.6,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.21,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT05-0",
+    "facts": [
+      {
+        "id": "G",
+        "source": "2",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT05-1",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 12000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.1,
+        "unit": "kWh",
+        "per": 1000
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT05-2",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 12000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.1,
+        "unit": "kWh",
+        "per": 1000
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.054,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT05-3",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 12000,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.1,
+        "unit": "kWh",
+        "per": 1000
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 480.0,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT06-0",
+    "facts": [
+      {
+        "id": "G",
+        "source": "2",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT06-1",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 800,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.144,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.00032,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT06-2",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 800,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.144,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 5.760,
+        "unit": "g",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  },
+  {
+    "id": "EXT06-3",
+    "facts": [
+      {
+        "id": "W",
+        "source": "2",
+        "scope": "target",
+        "value": 800,
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "E",
+        "source": "3",
+        "scope": "target",
+        "value": 0.144,
+        "unit": "kJ",
+        "per": 1
+      },
+      {
+        "id": "C",
+        "source": "4",
+        "scope": "target",
+        "value": 0.007904,
+        "unit": "kg",
+        "period": "day",
+        "uniform": true
+      },
+      {
+        "id": "G",
+        "source": "5",
+        "scope": "target",
+        "low": 45,
+        "high": 247,
+        "unit": "g/kWh"
+      }
+    ]
+  }
+]

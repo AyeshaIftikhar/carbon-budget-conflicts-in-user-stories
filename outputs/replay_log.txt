@@ -1,0 +1,73 @@
+$ python -m unittest discover -v
+test_ambiguous_hourly_distribution (test_checker.CheckerTests.test_ambiguous_hourly_distribution) ... ok
+test_conflict_only_above_boundary (test_checker.CheckerTests.test_conflict_only_above_boundary) ... ok
+test_entire_grid_interval_conflicts (test_checker.CheckerTests.test_entire_grid_interval_conflicts) ... ok
+test_equality_at_high_endpoint_is_feasible (test_checker.CheckerTests.test_equality_at_high_endpoint_is_feasible) ... ok
+test_equality_at_low_endpoint_is_conditional (test_checker.CheckerTests.test_equality_at_low_endpoint_is_conditional) ... ok
+test_exact_fraction_near_boundary (test_checker.CheckerTests.test_exact_fraction_near_boundary) ... ok
+test_hourly_workload_applies_only_to_stated_window (test_checker.CheckerTests.test_hourly_workload_applies_only_to_stated_window) ... ok
+test_invalid_or_missing_quantity (test_checker.CheckerTests.test_invalid_or_missing_quantity) ... ok
+test_normalize_hour_kilojoules_and_grid_mwh (test_checker.CheckerTests.test_normalize_hour_kilojoules_and_grid_mwh) ... ok
+test_scope_mismatch (test_checker.CheckerTests.test_scope_mismatch) ... ok
+test_zero_energy_floor_gives_no_finite_threshold (test_checker.CheckerTests.test_zero_energy_floor_gives_no_finite_threshold) ... ok
+test_constructed_labels_and_source_provenance (test_external_integrity.ExternalIntegrityTests.test_constructed_labels_and_source_provenance) ... ok
+test_grid_snapshot_matches_raw_source (test_external_integrity.ExternalIntegrityTests.test_grid_snapshot_matches_raw_source) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.003s
+
+OK
+
+$ python evaluate.py
+primary direct {'n': 23, 'verdict_correct': 23, 'macro_f1': 1.0, 'numeric_cases': 18, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 23}
+Mismatches: []
+primary hybrid {'n': 23, 'verdict_correct': 23, 'macro_f1': 1.0, 'numeric_cases': 18, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 23}
+Mismatches: []
+all_original direct {'n': 24, 'verdict_correct': 24, 'macro_f1': 1.0, 'numeric_cases': 18, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 24}
+Mismatches: []
+all_original hybrid {'n': 24, 'verdict_correct': 24, 'macro_f1': 1.0, 'numeric_cases': 18, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 24}
+Mismatches: []
+all_fixed_week_intensity direct {'n': 24, 'verdict_correct': 23, 'macro_f1': 0.958041958041958, 'numeric_cases': 19, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 23}
+Mismatches: ['A09']
+all_fixed_week_intensity hybrid {'n': 24, 'verdict_correct': 23, 'macro_f1': 0.958041958041958, 'numeric_cases': 19, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 23}
+Mismatches: ['A09']
+stress_primary direct {'n': 15, 'verdict_correct': 15, 'macro_f1': 1.0, 'numeric_cases': 12, 'threshold_correct': 12, 'evidence_correct': 12, 'joint_correct': 15}
+Mismatches: []
+stress_primary hybrid {'n': 15, 'verdict_correct': 15, 'macro_f1': 1.0, 'numeric_cases': 12, 'threshold_correct': 12, 'evidence_correct': 12, 'joint_correct': 15}
+Mismatches: []
+stress_all direct {'n': 16, 'verdict_correct': 16, 'macro_f1': 1.0, 'numeric_cases': 12, 'threshold_correct': 12, 'evidence_correct': 12, 'joint_correct': 16}
+Mismatches: []
+stress_all hybrid {'n': 16, 'verdict_correct': 16, 'macro_f1': 1.0, 'numeric_cases': 12, 'threshold_correct': 12, 'evidence_correct': 12, 'joint_correct': 16}
+Mismatches: []
+stress_peak_as_power_ceiling direct {'n': 16, 'verdict_correct': 15, 'macro_f1': 0.9365079365079365, 'numeric_cases': 12, 'threshold_correct': 12, 'evidence_correct': 12, 'joint_correct': 15}
+Mismatches: ['B09']
+stress_peak_as_power_ceiling hybrid {'n': 16, 'verdict_correct': 15, 'macro_f1': 0.9365079365079365, 'numeric_cases': 12, 'threshold_correct': 12, 'evidence_correct': 12, 'joint_correct': 15}
+Mismatches: ['B09']
+
+$ python evaluate_external.py
+direct {'n': 24, 'verdict_correct': 24, 'macro_f1': 1.0, 'numeric_cases': 18, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 24}
+mismatches []
+hybrid {'n': 24, 'verdict_correct': 24, 'macro_f1': 1.0, 'numeric_cases': 18, 'threshold_correct': 18, 'evidence_correct': 18, 'joint_correct': 24}
+mismatches []
+Observed-context threshold comparisons:
+EXT01-1 30 336 0
+EXT01-2 80 295 1
+EXT01-3 250 0 0
+EXT02-1 40 336 0
+EXT02-2 120 205 1
+EXT02-3 247 0 1
+EXT03-1 20 336 0
+EXT03-2 150 155 1
+EXT03-3 300 0 0
+EXT04-1 44 336 0
+EXT04-2 200 61 2
+EXT04-3 350 0 0
+EXT05-1 0 336 0
+EXT05-2 45 334 2
+EXT05-3 400 0 0
+EXT06-1 10 336 0
+EXT06-2 180 100 3
+EXT06-3 247 0 1
+
+$ python export_dataset.py
+Exported 64 cases; 62 primary cases

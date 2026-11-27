@@ -1,0 +1,62 @@
+[
+  {
+    "family": "upload_staged_images",
+    "source_file": "g18-neurohub.txt",
+    "source_line_one_based": 11,
+    "original_line_sha256": "f8478053619df31801d4e92e389fefe75a843dda4d9ef2d908ba8683dabd229a",
+    "paraphrased_story": "As a researcher, I want to upload image files before attaching them to a laboratory record.",
+    "source_url": "https://zenodo.org/records/13880060/files/g18-neurohub.txt?download=1",
+    "additions": "Image-only specialization where required; all numeric acceptance criteria are constructed.",
+    "citation": "Dalpiaz, F. Requirements data sets (user stories). DOI 10.17632/7zbk8zsd8y.1"
+  },
+  {
+    "family": "attach_image_batch",
+    "source_file": "g18-neurohub.txt",
+    "source_line_one_based": 51,
+    "original_line_sha256": "d561505505e15fa28ba91e8f1f4d6407e5c221826498ce6430922b40a6ef6b1d",
+    "paraphrased_story": "As a user, I want to attach a batch of image files to one laboratory record.",
+    "source_url": "https://zenodo.org/records/13880060/files/g18-neurohub.txt?download=1",
+    "additions": "Image-only specialization where required; all numeric acceptance criteria are constructed.",
+    "citation": "Dalpiaz, F. Requirements data sets (user stories). DOI 10.17632/7zbk8zsd8y.1"
+  },
+  {
+    "family": "download_image_batch",
+    "source_file": "g18-neurohub.txt",
+    "source_line_one_based": 52,
+    "original_line_sha256": "999bc402cca162d092a52835cbf63e04fcf0389a0f345d6b4132ea24c88541ab",
+    "paraphrased_story": "As a user, I want to download a group of image files from search results.",
+    "source_url": "https://zenodo.org/records/13880060/files/g18-neurohub.txt?download=1",
+    "additions": "Image-only specialization where required; all numeric acceptance criteria are constructed.",
+    "citation": "Dalpiaz, F. Requirements data sets (user stories). DOI 10.17632/7zbk8zsd8y.1"
+  },
+  {
+    "family": "annotate_physiology",
+    "source_file": "g18-neurohub.txt",
+    "source_line_one_based": 79,
+    "original_line_sha256": "85b1fa0d1b7367f485544682e7fc22e251537f8902cbfcdf0b2099607411f388",
+    "paraphrased_story": "As a researcher, I want to add standard descriptive metadata to physiology images.",
+    "source_url": "https://zenodo.org/records/13880060/files/g18-neurohub.txt?download=1",
+    "additions": "Image-only specialization where required; all numeric acceptance criteria are constructed.",
+    "citation": "Dalpiaz, F. Requirements data sets (user stories). DOI 10.17632/7zbk8zsd8y.1"
+  },
+  {
+    "family": "search_cell_images",
+    "source_file": "g18-neurohub.txt",
+    "source_line_one_based": 82,
+    "original_line_sha256": "385a2b45727c559bca056afe75daad4827a0c326f5819c5f466647dd5acfbae1",
+    "paraphrased_story": "As a researcher, I want to find cell images using their descriptive metadata.",
+    "source_url": "https://zenodo.org/records/13880060/files/g18-neurohub.txt?download=1",
+    "additions": "Image-only specialization where required; all numeric acceptance criteria are constructed.",
+    "citation": "Dalpiaz, F. Requirements data sets (user stories). DOI 10.17632/7zbk8zsd8y.1"
+  },
+  {
+    "family": "bulk_image_upload",
+    "source_file": "g18-neurohub.txt",
+    "source_line_one_based": 93,
+    "original_line_sha256": "06698f7eb2a3483d3968ab8b44f057af89ce2542b05b56e3c81d3692a041149f",
+    "paraphrased_story": "As a researcher, I want to upload image folders in batches with little manual work.",
+    "source_url": "https://zenodo.org/records/13880060/files/g18-neurohub.txt?download=1",
+    "additions": "Image-only specialization where required; all numeric acceptance criteria are constructed.",
+    "citation": "Dalpiaz, F. Requirements data sets (user stories). DOI 10.17632/7zbk8zsd8y.1"
+  }
+]

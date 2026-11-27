@@ -1,0 +1,164 @@
+[
+  {
+    "id": "EXT01-1",
+    "threshold_gCO2_per_kwh": 30,
+    "observations": 336,
+    "exceeding_boundary": 336,
+    "at_boundary": 0,
+    "fraction_exceeding": 1.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT01-2",
+    "threshold_gCO2_per_kwh": 80,
+    "observations": 336,
+    "exceeding_boundary": 295,
+    "at_boundary": 1,
+    "fraction_exceeding": 0.8779761904761905,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT01-3",
+    "threshold_gCO2_per_kwh": 250,
+    "observations": 336,
+    "exceeding_boundary": 0,
+    "at_boundary": 0,
+    "fraction_exceeding": 0.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT02-1",
+    "threshold_gCO2_per_kwh": 40,
+    "observations": 336,
+    "exceeding_boundary": 336,
+    "at_boundary": 0,
+    "fraction_exceeding": 1.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT02-2",
+    "threshold_gCO2_per_kwh": 120,
+    "observations": 336,
+    "exceeding_boundary": 205,
+    "at_boundary": 1,
+    "fraction_exceeding": 0.6101190476190477,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT02-3",
+    "threshold_gCO2_per_kwh": 247,
+    "observations": 336,
+    "exceeding_boundary": 0,
+    "at_boundary": 1,
+    "fraction_exceeding": 0.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT03-1",
+    "threshold_gCO2_per_kwh": 20,
+    "observations": 336,
+    "exceeding_boundary": 336,
+    "at_boundary": 0,
+    "fraction_exceeding": 1.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT03-2",
+    "threshold_gCO2_per_kwh": 150,
+    "observations": 336,
+    "exceeding_boundary": 155,
+    "at_boundary": 1,
+    "fraction_exceeding": 0.46130952380952384,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT03-3",
+    "threshold_gCO2_per_kwh": 300,
+    "observations": 336,
+    "exceeding_boundary": 0,
+    "at_boundary": 0,
+    "fraction_exceeding": 0.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT04-1",
+    "threshold_gCO2_per_kwh": 44,
+    "observations": 336,
+    "exceeding_boundary": 336,
+    "at_boundary": 0,
+    "fraction_exceeding": 1.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT04-2",
+    "threshold_gCO2_per_kwh": 200,
+    "observations": 336,
+    "exceeding_boundary": 61,
+    "at_boundary": 2,
+    "fraction_exceeding": 0.18154761904761904,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT04-3",
+    "threshold_gCO2_per_kwh": 350,
+    "observations": 336,
+    "exceeding_boundary": 0,
+    "at_boundary": 0,
+    "fraction_exceeding": 0.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT05-1",
+    "threshold_gCO2_per_kwh": 0,
+    "observations": 336,
+    "exceeding_boundary": 336,
+    "at_boundary": 0,
+    "fraction_exceeding": 1.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT05-2",
+    "threshold_gCO2_per_kwh": 45,
+    "observations": 336,
+    "exceeding_boundary": 334,
+    "at_boundary": 2,
+    "fraction_exceeding": 0.9940476190476191,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT05-3",
+    "threshold_gCO2_per_kwh": 400,
+    "observations": 336,
+    "exceeding_boundary": 0,
+    "at_boundary": 0,
+    "fraction_exceeding": 0.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT06-1",
+    "threshold_gCO2_per_kwh": 10,
+    "observations": 336,
+    "exceeding_boundary": 336,
+    "at_boundary": 0,
+    "fraction_exceeding": 1.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT06-2",
+    "threshold_gCO2_per_kwh": 180,
+    "observations": 336,
+    "exceeding_boundary": 100,
+    "at_boundary": 3,
+    "fraction_exceeding": 0.2976190476190476,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  },
+  {
+    "id": "EXT06-3",
+    "threshold_gCO2_per_kwh": 247,
+    "observations": 336,
+    "exceeding_boundary": 0,
+    "at_boundary": 1,
+    "fraction_exceeding": 0.0,
+    "interpretation": "Candidate constant-intensity daily contexts; not measured daily violations"
+  }
+]
