@@ -8,7 +8,7 @@ from evaluate import keyed, score
 ROOT = Path(__file__).resolve().parent
 
 def read(path):
-    return json.loads((ROOT / path).read_text())
+    return json.loads((ROOT / path).read_text(encoding='utf-8'))
 
 def main():
     cases = read('data/external/cases.json')
@@ -40,7 +40,7 @@ def main():
     for path, obj in [('runs/external_derived.json',list(derived.values())),
                       ('runs/external_metrics.json',metrics),
                       ('runs/grid_context_analysis.json',context_analysis)]:
-        (ROOT / path).write_text(json.dumps(obj, default=str, indent=2)+'\n')
+        (ROOT / path).write_text(json.dumps(obj, default=str, indent=2)+'\n', encoding='utf-8')
     for arm,m in metrics.items():
         print(arm,{k:v for k,v in m.items() if k not in {'cases','confusion'}})
         print('mismatches',[r['id'] for r in m['cases'] if not all(r[k] for k in ['verdict_ok','threshold_ok','evidence_ok'])])
