@@ -1,7 +1,7 @@
 {
   "files_sha256": {
-    "README.md": "ee5c43a264a08724d362eabfdea1dd00f3cc8df1fe8add009ffe018070779235",
-    "START_HERE.md": "f58e0419197e0d11f7e83e845a2ab77299dcfb1805fcc2083a51e1c466599339",
+    "README.md": "5d886a2ed44801f3bd4086fdee8f0873a2ffc56c35c2fca5f42fcb5101d6800a",
+    "START_HERE.md": "8ea1afb0f4d889f97e57aad28f906b55004c159353ccfc53c58506ba79a4361e",
     "baseline_prompt.md": "98d068f9011fe87dbc3d049e4cd83018f2fc896ca5e5f270c915aa63ea1fc89a",
     "build_external_cases.py": "b09bf135d720b7cadcc0d5a058ea6a4938d4fd45afa1a2b4af4169a663cd6d9b",
     "checker.py": "fcf12bdc8b905b29ff156e009bb5ae9d6be735899968e2c5b78e99db53162609",
@@ -17,8 +17,8 @@
     "data/scenarios_64.json": "9d8267e667c0d02c29e2c1b6aad1e4fafe13f8367786128e3072a936ebb48dcd",
     "data/stress_cases.json": "b83f6117a00ce4a34bd7b778512d2c005e3c9de0eefef411ad8cff3137b6dc7a",
     "data/stress_reference.json": "0d459972e9f1e0135fa6daf2fe47892ffb90c1e4d39743fc66ef9ce67c3eaebf",
-    "evaluate.py": "d09139b6d37c19eea35a4d63deb965e96274af0d4ef0c83df49f0be48f67279a",
-    "evaluate_external.py": "9cfd983a81518c0b04c2a4e3a0527c79b29bcb6ddd96055b64929d3f344e3ac3",
+    "evaluate.py": "6099c86c27ba2a5454c890a662c7bcf250554e4caf9033e07b4fce3ac6d144d6",
+    "evaluate_external.py": "e65a88617c78c288b32b5c27e62b1cc12cde986c423b814484c365cf6f319c16",
     "examples/facts_A01.json": "5b0ee37252c0eed7a76424aa40aeba8ab2749d20ea2e2fa14b8e81f6a7629706",
     "export_dataset.py": "34cb4985ef51f3b3a4216c675fbd528bd6a8242c7e91a0b99d5e360bedbe0a78",
     "external_direct_prompt.md": "f4f22f29fb460d7112476b68bdacb6389e5745f1c3e9e9112dbe4d98c2a3f730",

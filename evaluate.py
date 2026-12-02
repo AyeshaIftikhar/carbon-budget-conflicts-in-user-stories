@@ -12,7 +12,7 @@ AMBIGUOUS = "A09"
 
 
 def read(path):
-    return json.loads((ROOT / path).read_text())
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
 def keyed(rows, ids):
@@ -47,7 +47,9 @@ def score(reference, predictions):
     for label in CLASSES:
         actual = sum(confusion[label].values())
         predicted = sum(row[label] for row in confusion.values())
-        f1.append(2 * confusion[label][label] / (actual + predicted))
+        # A class absent from both reference and prediction contributes no error.
+        f1.append(2 * confusion[label][label] / (actual + predicted)
+                  if actual + predicted else 1.0)
     numeric = [row for row in cases if row["threshold_expected"] is not None]
     return dict(n=len(cases), verdict_correct=sum(row["verdict_ok"] for row in cases),
                 macro_f1=sum(f1) / len(f1), numeric_cases=len(numeric),
@@ -97,7 +99,8 @@ def main():
     for filename, payload in (("derived.json", list(structured.values())),
                               ("stress_derived.json", list(stress_structured.values())),
                               ("metrics.json", comparisons)):
-        (ROOT / "runs" / filename).write_text(json.dumps(payload, default=str, indent=2) + "\n")
+        (ROOT / "runs" / filename).write_text(json.dumps(payload, default=str, indent=2) + "\n",
+                                                 encoding="utf-8")
     for analysis, arms in comparisons.items():
         for arm, metrics in arms.items():
             summary = {k: v for k, v in metrics.items() if k not in {"cases", "confusion"}}
