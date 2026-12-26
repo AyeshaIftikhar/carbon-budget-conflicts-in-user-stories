@@ -4,7 +4,7 @@ This package contains the final deterministic prototype, the complete scenario d
 
 ## Quick start in VS Code
 
-1. Extract the ZIP and open the `ARE_Carbon_Budget_Prototype` folder in VS Code.
+1. Clone or download this repository and open its folder in VS Code.
 2. Open the terminal in that folder.
 3. Run:
 

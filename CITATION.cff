@@ -1,0 +1,27 @@
+# The DOI will be added once Zenodo has issued it (see docs/release_checklist.md).
+cff-version: 1.2.0
+message: "If you use this prototype or its evaluation scenarios, please cite it using this metadata."
+type: software
+title: "Detecting Conditional Carbon Budget Conflicts in Agile User Stories by Identifying the Grid Carbon Intensity at Which Requirements Become Infeasible"
+version: "1.0.0"
+date-released: "2026-12-26"
+# Code licence. Data and documentation are CC BY 4.0 (see LICENSE-DATA).
+license: MIT
+repository-code: "https://github.com/AyeshaIftikhar/carbon-budget-conflicts-in-user-stories"
+authors:
+  - family-names: Iftikhar
+    given-names: Ayesha
+    affiliation: "School of Systems and Technology, University of Management and Technology, Lahore, Pakistan"
+  - family-names: Tufail
+    given-names: Ayan
+    affiliation: "School of Systems and Technology, University of Management and Technology, Lahore, Pakistan"
+  - family-names: Arshad
+    given-names: Arfan
+    affiliation: "School of Systems and Technology, University of Management and Technology, Lahore, Pakistan"
+keywords:
+  - sustainable requirements engineering
+  - agile user stories
+  - carbon budgets
+  - conditional conflicts
+  - requirements verification
+  - large language models

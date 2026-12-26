@@ -7,8 +7,8 @@ ROOT=Path(__file__).resolve().parent
 def main():
     rows=[]
     for name,case_file,ref_file in [('synthetic_initial','cases.json','reference.json'),('synthetic_stress','stress_cases.json','stress_reference.json'),('source_derived_augmented','external/cases.json','external/reference.json')]:
-        cases=json.loads((ROOT/'data'/case_file).read_text())
-        refs={r['id']:r for r in json.loads((ROOT/'data'/ref_file).read_text())}
+        cases=json.loads((ROOT/'data'/case_file).read_text(encoding='utf-8'))
+        refs={r['id']:r for r in json.loads((ROOT/'data'/ref_file).read_text(encoding='utf-8'))}
         for case in cases:
             ref=refs[case['id']]
             rows.append(dict(id=case['id'],dataset=name,
@@ -19,8 +19,8 @@ def main():
                 context=case.get('context',''),clauses=case['clauses'],
                 reference_verdict=ref['verdict'],reference_threshold=ref['threshold'],
                 reference_evidence=ref['evidence']))
-    (ROOT/'data/combined_cases.json').write_text(json.dumps(rows,indent=2)+'\n')
-    with (ROOT/'data/combined_cases.csv').open('w',newline='') as f:
+    (ROOT/'data/combined_cases.json').write_text(json.dumps(rows,indent=2)+'\n',encoding='utf-8')
+    with (ROOT/'data/combined_cases.csv').open('w',encoding='utf-8',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=rows[0].keys())
         writer.writeheader()
         for row in rows:

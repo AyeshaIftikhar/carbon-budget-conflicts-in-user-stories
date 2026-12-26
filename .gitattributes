@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Store text with LF and check it out with LF on every platform, so that the
+# SHA-256 hashes in package_manifest.json and provenance/ hold after cloning.
+* text=auto eol=lf
+
+# Recorded files whose exact bytes matter. The CSV exports use CRLF line endings.
+*.csv -text
+provenance/neso.json -text

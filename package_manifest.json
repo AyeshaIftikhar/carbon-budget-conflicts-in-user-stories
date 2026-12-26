@@ -1,7 +1,12 @@
 {
   "files_sha256": {
-    "README.md": "5d886a2ed44801f3bd4086fdee8f0873a2ffc56c35c2fca5f42fcb5101d6800a",
-    "START_HERE.md": "8ea1afb0f4d889f97e57aad28f906b55004c159353ccfc53c58506ba79a4361e",
+    "CITATION.cff": "c64285f3b8441b7e953c33de2c3bb17368b95bfcfe2bc3e957e6ba924cecd698",
+    "LICENSE": "a07bf8661b7059da895b5b5a21b945eec87dc79e2d5d05007c31e2bf7655d34e",
+    "LICENSE-DATA": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "README.md": "f946bc9404faed4377dbc9ad6a5a4a0daa46be661b3a5f180bb5ffb49a297b3c",
+    "RELEASE_NOTES.md": "46f545332441987fa6b6a7dab5b6d7e7b7d4887b4c8c93a050b5f456f4ac6ed3",
+    "START_HERE.md": "7b2d31b8e19d15816a1b045c094e5adf86e048196c2cd8b5207525e71c7c0d0c",
+    "THIRD_PARTY_NOTICES.md": "fb60a9264770f3f9ac7ae10f3e398f79e4e39dd4b804ad39fc8213426b5513ce",
     "baseline_prompt.md": "98d068f9011fe87dbc3d049e4cd83018f2fc896ca5e5f270c915aa63ea1fc89a",
     "build_external_cases.py": "b09bf135d720b7cadcc0d5a058ea6a4938d4fd45afa1a2b4af4169a663cd6d9b",
     "checker.py": "fcf12bdc8b905b29ff156e009bb5ae9d6be735899968e2c5b78e99db53162609",
@@ -17,10 +22,15 @@
     "data/scenarios_64.json": "9d8267e667c0d02c29e2c1b6aad1e4fafe13f8367786128e3072a936ebb48dcd",
     "data/stress_cases.json": "b83f6117a00ce4a34bd7b778512d2c005e3c9de0eefef411ad8cff3137b6dc7a",
     "data/stress_reference.json": "0d459972e9f1e0135fa6daf2fe47892ffb90c1e4d39743fc66ef9ce67c3eaebf",
+    "docs/data_provenance.md": "dba93581be913b302bfe27b3790fba16ba05d9c94e975f799a285209694b315b",
+    "docs/limitations.md": "4f841a8718f7cffb2b34776cd52ccc2e6f0552819d5b932fc9fa5f3773e25937",
+    "docs/methodology.md": "d018cfc52a9272bd1482f2149f67376395527d64d60bb2fd52ed944a42cb8a25",
+    "docs/release_checklist.md": "f180850773d9536af720cff3bdf68b6c01814168dad8dd3f962b5d5498d23dd8",
+    "docs/reproduction.md": "e6d5d41f08131892e4dadb4fbb5e2e485f7fa9f646b980d9ab0b95a5c93135ca",
     "evaluate.py": "6099c86c27ba2a5454c890a662c7bcf250554e4caf9033e07b4fce3ac6d144d6",
     "evaluate_external.py": "e65a88617c78c288b32b5c27e62b1cc12cde986c423b814484c365cf6f319c16",
     "examples/facts_A01.json": "5b0ee37252c0eed7a76424aa40aeba8ab2749d20ea2e2fa14b8e81f6a7629706",
-    "export_dataset.py": "34cb4985ef51f3b3a4216c675fbd528bd6a8242c7e91a0b99d5e360bedbe0a78",
+    "export_dataset.py": "7291d3133a8e00fa732942876fa346b2b4c62ec768252065c75f4221d29ca6d2",
     "external_direct_prompt.md": "f4f22f29fb460d7112476b68bdacb6389e5745f1c3e9e9112dbe4d98c2a3f730",
     "external_extract_prompt.md": "491cc87f33f4d70c29aff706f2955f4eb76c5cb9c26c331299ec42a2b0cd5f49",
     "extraction_prompt.md": "17b4e4f0e841bc245decf51bf314e426d7efa7583265f23efa3a753be1c24365",
@@ -65,5 +75,6 @@
   "scientific_checker": "Unchanged from recorded replication",
   "included_cases": 64,
   "primary_cases": 62,
-  "delivery_changes": "Added offline replay CLI, unified runner, clean scenario inputs, separate labels, and combined reports."
+  "delivery_changes": "Added offline replay CLI, unified runner, clean scenario inputs, separate labels, and combined reports.",
+  "release_preparation": "v1.0.0: documentation, citation metadata, and third-party notices added; explicit UTF-8 in scripts; fixed Git line endings. Scenarios, labels, prompts, saved responses, checker logic, and results unchanged."
 }

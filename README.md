@@ -1,157 +1,181 @@
-# Conditional carbon budget conflicts in agile user stories
+# Carbon budget conflicts in user stories
 
-Replication materials for the original research manuscript draft.
+Prototype, scenarios, and recorded results for the manuscript:
 
-The study asks whether a set of agile acceptance criteria about operational electricity emissions can all hold at once. Each case (a "bundle") states four things:
+> **Detecting Conditional Carbon Budget Conflicts in Agile User Stories by Identifying the Grid Carbon Intensity at Which Requirements Become Infeasible**
+>
+> Ayesha Iftikhar, Ayan Tufail, and Arfan Arshad
+> University of Management and Technology, Lahore, Pakistan
 
-| Clause | Meaning |
+## The problem
+
+An agile team may require a minimum daily workload and also cap daily carbon emissions. Each requirement can look reasonable alone, yet the two become impossible to meet together once the electricity grid is carbon intensive enough.
+
+The prototype finds the grid carbon intensity at which that happens. A large language model (LLM) extracts the quantities from the acceptance criteria. A deterministic Python checker then converts units, compares scope labels, calculates the threshold, and records the clauses behind it. The study compares this hybrid approach with asking an LLM for the answer directly.
+
+## Research questions
+
+1. **RQ1.** What is the accuracy of direct LLM reasoning and an LLM-assisted deterministic checker for the four modeled feasibility outcomes?
+2. **RQ2.** How accurately can these approaches calculate the grid carbon intensity threshold above which the requirements become infeasible and identify the clauses supporting that calculation?
+3. **RQ3.** How do the missing acceptance criteria, ambiguous requirements, and changes in grid carbon intensity affect the interpretation of carbon budget conflicts?
+
+RQ3 is exploratory. The study did not measure automatic ambiguity detection or benefits for analysts.
+
+## Worked example
+
+Scenario A01 contains these criteria:
+
+| Input | Value |
 |---|---|
-| **W** | Minimum daily successful workload (e.g. at least 4,000 images per day) |
-| **E** | Lower bound on electricity per successful unit (e.g. at least 0.2 Wh per image) |
-| **C** | Upper cap on daily operational emissions (e.g. at most 400 g CO2e per day) |
-| **G** | Range of grid carbon intensity (e.g. 200–650 g CO2e/kWh) |
+| Workload | At least 10,000 images per day |
+| Energy per unit | At least 0.2 Wh per image |
+| Carbon budget | At most 0.8 kg CO2e per day |
+| Grid range | 250–600 g CO2e/kWh |
 
-The answer is one of four verdicts. The threshold is the cap divided by the minimum daily energy, in g/kWh. A conflict exists strictly above it.
+```text
+Minimum energy = 10,000 × 0.2 Wh       = 2 kWh per day
+Threshold      = 800 g CO2e ÷ 2 kWh    = 400 g CO2e/kWh
+```
 
-- `always_conflict`: the cap cannot be met anywhere in the grid range.
-- `conditional_conflict`: the cap cannot be met in part of the grid range.
-- `no_conflict`: the cap can be met throughout the range (under the encoded lower-bound model).
-- `insufficient_information`: the clauses do not give a comparable set of constraints, for example because they refer to different deployments or are missing.
+At 400 g CO2e/kWh the budget is exactly met, which is allowed. Above 400 the workload cannot fit within the budget. Because 400 lies inside the grid range, the verdict is `conditional_conflict`.
 
-## Quick start
+| Verdict | Meaning |
+|---|---|
+| `always_conflict` | The budget cannot be met anywhere in the grid range |
+| `conditional_conflict` | The budget cannot be met in the upper part of the grid range |
+| `no_conflict` | No contradiction was demonstrated within the encoded bounds |
+| `insufficient_information` | The criteria do not supply a comparable set of quantities |
 
-Python 3.10 or newer, standard library only. The recorded results used Python 3.12. No packages, API keys, or network access are needed.
+**`no_conflict` does not guarantee real-world compliance.** The workload and energy figures are minimums, so actual use and emissions can be higher.
+
+## Installation
+
+You need Python 3.10 or newer and nothing else. The code uses only the standard library, so there are no packages to install, and evaluation needs no API key or network access.
+
+Clone or download the repository, then open a terminal in its folder. On Windows, use `python` or `py` in place of `python3`.
+
+## Usage
+
+**Run all tests and evaluations:**
 
 ```sh
 python3 run_all.py
 ```
 
-On Windows, use `python run_all.py` or `py run_all.py`. This runs the 13 tests, replays all three datasets from the saved model outputs, and writes reports to `outputs/`. Expected output:
+The summary should end with:
 
-```
+```text
+Included: 24 initial + 16 stress + 24 augmented = 64 cases.
+Primary analysis: 62 cases; A09 and B09 retained for sensitivity analysis.
 direct: verdicts 62/62; finite thresholds 48/48; exact evidence 48/48; macro-F1 1.0000
 hybrid: verdicts 62/62; finite thresholds 48/48; exact evidence 48/48; macro-F1 1.0000
+Reports: outputs/results_64.csv, outputs/results_64.json, outputs/metrics_all.json
 ```
 
-`START_HERE.md` has a step-by-step guide and commands for inspecting single cases.
-
-## What the study compares
-
-Each dataset was given to an AI model in two ways. Each has its own prompt.
-
-1. **Direct**: the model reads the bundle and returns the verdict, threshold, and supporting clause IDs itself.
-2. **Hybrid (extract + check)**: the model only extracts the quantities, units, periods, and scopes as structured `facts`. The deterministic `checker.py` then normalizes units, calculates the threshold exactly, and assigns the verdict.
-
-Both conditions are scored against the same reference answers. On the recorded runs, both reach the same score on the 62 primary cases, so this replay does not show a general accuracy advantage for either one. The difference is that the hybrid answer comes with an exact, inspectable calculation.
-
-## Datasets
-
-| Set | Cases | IDs | Input file | Reference |
-|---|---|---|---|---|
-| Initial | 24 | A01–A24 | `data/cases.json` | `data/reference.json` |
-| Stress | 16 | B01–B16 | `data/stress_cases.json` | `data/stress_reference.json` |
-| Source-derived extension | 24 | EXT01-0–EXT06-3 | `data/external/cases.json` | `data/external/reference.json` |
-
-That makes 64 cases in total. A09 and B09 are ambiguous: their correct answer depends on interpretation. They are excluded from the primary analysis, which leaves 62 cases. They are scored separately under each alternative interpretation (see `data/reference_notes.md`). Combined exports are in `data/combined_cases.json` and `data/combined_cases.csv`. Inputs without labels are in `data/scenarios_64.json`, and the labels alone are in `data/labels_64.json`.
-
-The initial and stress cases are AI-generated synthetic scenarios. The extension is described under [Source-derived extension](#source-derived-extension).
-
-## Prompts and recorded runs
-
-The six `*_prompt.md` files are the exact instructions used to produce the recorded model outputs in `runs/`. Each prompt was given to the model together with its dataset's input file. Reference labels were not shown to the model.
-
-| Prompt | Set | Condition | Recorded output | Scored output |
-|---|---|---|---|---|
-| `baseline_prompt.md` | Initial | Direct | `runs/direct.json` | n/a |
-| `extraction_prompt.md` | Initial | Hybrid | `runs/extracted.json` | `runs/derived.json` |
-| `stress_direct_prompt.md` | Stress | Direct | `runs/stress_direct.json` | n/a |
-| `stress_extract_prompt.md` | Stress | Hybrid | `runs/stress_extracted.json` | `runs/stress_derived.json` |
-| `external_direct_prompt.md` | Extension | Direct | `runs/external_direct.json` | n/a |
-| `external_extract_prompt.md` | Extension | Hybrid | `runs/external_extracted.json` | `runs/external_derived.json` |
-
-The recorded runs were produced in ChatGPT Codex, with one isolated session per condition per set and the default model configuration. The model snapshot and decoding settings were not exposed. `provenance/experiment_manifest.json` records SHA-256 hashes of each prompt, input, and output.
-
-**Do not edit the prompt files.** They document what produced the reported results. Changing one makes the package inconsistent with its own outputs. If you want different wording for new runs, add a new file (e.g. `extraction_prompt_v2.md`) and keep the original.
-
-## Two ways to use this package
-
-### 1. Reproduce the reported results (no model needed)
-
-`python3 run_all.py` (or the individual steps below) reads the saved outputs in `runs/`, re-runs the checker on the saved extractions, and recomputes all scores. This is an exact, offline replay.
+**Inspect individual cases:**
 
 ```sh
-python3 -m unittest discover -v
-python3 evaluate.py            # initial + stress sets, ambiguity sensitivity analyses
-python3 evaluate_external.py   # extension set, grid context comparison
-python3 export_dataset.py      # combined JSON/CSV exports
+python3 prototype.py --list
+python3 prototype.py --case A01
+python3 prototype.py --case EXT03-2
 ```
 
-### 2. Run the experiment with a new model
-
-You can run the same prompts with another model, such as a newer ChatGPT, Claude, or any other LLM. This is a **new experiment, not a replication**: results can differ between models and even between repeated runs of the same model. This package contains no API client, so calling the model is up to you.
-
-1. Give the model one prompt plus the matching input file (e.g. `baseline_prompt.md` + `data/cases.json`). Do not include reference files, labels, or saved outputs in its context.
-2. Save the response as JSON in the same shape as the recorded output:
-   - Direct: an array of `{"id", "verdict", "threshold", "evidence"}`, one object per case. `threshold` is a number or `null`, and `evidence` is a list of clause IDs or `null`.
-   - Hybrid: an array of `{"id", "facts"}`, where `facts` follows the field list in the extraction prompt.
-3. Work in a separate copy or branch, replace the corresponding file in `runs/`, and run `python3 run_all.py` to score it. The originals remain in git history and in the provenance hashes.
-4. Record the model name and version, date, decoding settings, and whether each session was fresh. Without this, the new results cannot be interpreted or compared.
-
-To check a single hybrid extraction without the full pipeline:
+**Evaluate your own structured facts file:**
 
 ```sh
-python3 prototype.py --facts my_facts.json
+python3 prototype.py --facts examples/facts_A01.json
 ```
 
-`examples/facts_A01.json` shows the expected format.
+Replace the example with your own file in the same format. The fields are described in [docs/methodology.md](docs/methodology.md#facts-file-format).
 
-## The checker
+> **Evaluation replays saved LLM responses.** Nothing here calls a model or reads new narrative text. To analyse a new user story, you must first turn it into a facts file, by hand or with a model of your choice.
 
-`checker.py` takes the extracted `facts` and returns the verdict, the exact threshold (as a `Fraction`), the supporting clauses, and the intermediate quantities. It expects exactly one fact for each of W, E, C and G, all with the same scope. Otherwise it returns `insufficient_information` with a reason. It does not read natural language; scope and accounting basis must be correct in the extraction. A `no_conflict` verdict applies to the encoded lower-bound model and does not guarantee actual deployment emissions.
+## Dataset
 
-The checker has not changed since the original runs, including for the extension.
+| Set | Cases | IDs | Origin | Threshold unit |
+|---|---:|---|---|---|
+| Initial | 24 | A01–A24 | AI-generated synthetic scenarios | g CO2e/kWh |
+| Stress | 16 | B01–B16 | AI-generated synthetic scenarios with distracting or outdated figures | g CO2e/kWh |
+| Augmented | 24 | EXT01-0–EXT06-3 | Six paraphrased NeuroHub stories with historical Great Britain grid data | g CO2/kWh |
 
-### Checker limitations
+**The numbers in the augmented cases are constructed.** Their workload targets, energy assumptions, and carbon caps are research assumptions made for this study. They are not NeuroHub requirements or measurements. Only the story themes and grid data come from public sources.
 
-These limitations do not change any recorded verdict. They matter when the checker receives new extractions.
+**CO2 and CO2e are not interchangeable.** CO2 counts carbon dioxide alone. CO2e also counts other greenhouse gases, converted to their carbon dioxide equivalent. The synthetic sets state their figures in CO2e. The augmented set uses CO2 because its grid data does. Each set keeps its own unit, and no conversion is made between them.
 
-- **One cap per bundle.** The checker requires exactly one fact for each of W, E, C and G, all with the same scope. The initial extraction prompt allows a cap that belongs to a different scope to be either omitted or reported under its own scope. Both choices return `insufficient_information`. This matches the reference for A21, the only case where it applies. If a bundle states both a main-scope cap and a cap for another scope, and both are reported, the checker sees two C facts and returns `insufficient_information` even though a valid main-scope cap exists.
-- **Hourly caps cover 24 hours.** An hourly C fact is always multiplied by 24, which matches the prompts' definition of an hourly cap as 24 hourly allowances summed into a daily budget. An `hours` field on a C fact is ignored without warning. For example, an 8-hour allowance would produce a daily cap three times too large. The prompts do not ask for `hours` on C, and no saved extraction includes it. This applies only to C; hourly workload facts (W) use the `hours` field.
-- **Unit symbols are case-sensitive.** Units must match the symbols in `checker.py` exactly (for example `kWh`, `g/kWh`). A variant such as `kwh` returns `insufficient_information`. Units are not normalized by case, because that would treat `mWh` as `MWh`.
+**Two ambiguous cases, A09 and B09, are kept but not scored in the primary analysis.** Each has two defensible answers:
 
-## Scoring
+- **A09** gives a weekly workload but a daily budget, without saying how work is spread over the week.
+- **B09** reports a 260 W peak that could be either a past observation or a guaranteed limit.
 
-For each case, the evaluators check three things: the verdict, the threshold (within 0.01 g/kWh), and the set of supporting clause IDs. They report counts of correct answers and macro-F1 over the four verdicts. If a verdict class appears in neither the reference nor the predictions of a subset, it counts as F1 = 1.0 for that class. For the stress and extension sets, the evaluators also confirm that every extracted clause ID exists in the case input.
+The primary analysis therefore uses 62 cases. Both cases are scored separately under each reading.
 
-Outputs:
+## Results
 
-- `outputs/metrics_all.json`: primary (62) and all-64 metrics for both conditions.
-- `outputs/results_64.csv` and `outputs/results_64.json`: per-case expected vs. predicted answers.
-- `runs/metrics.json`, `runs/external_metrics.json`: per-set metrics and sensitivity analyses.
-- `outputs/replay_log.txt`: the captured output of the last replay.
+Both approaches gave the same results on the 62 primary cases:
 
-## Source-derived extension
+| Set | Verdicts | Finite thresholds | Exact clause sets | Macro-F1 |
+|---|---:|---:|---:|---:|
+| Initial | 23/23 | 18/18 | 18/18 | 1.00 |
+| Stress | 15/15 | 12/12 | 12/12 | 1.00 |
+| Augmented | 24/24 | 18/18 | 18/18 | 1.00 |
+| **Total** | **62/62** | **48/48** | **48/48** | **1.00** |
 
-The 24 extension cases paraphrase six published NeuroHub workflow stories and use observed Great Britain grid intensities. Their workload targets, energy floors, and carbon caps are **constructed numerical acceptance criteria**. They are augmented research scenarios, not real stakeholder carbon requirements or measured NeuroHub emissions. Cases within a source family share a story and are not independent observations.
+**The hybrid approach did not outperform direct LLM reasoning.** What it adds is a stored calculation that can be inspected and rerun. Whether that helps analysts was not tested.
 
-The extension has six examples per verdict. Each family contains three constructed cap variants and one control without workload, energy, and cap. The caps were deliberately selected to exercise each verdict and endpoint equality. They do not estimate how often conflicts occur in practice.
+Read these scores with care:
 
-The extension was developed after seeing the original results, so it is exploratory and not an unseen validation set. The first audit found that generic workflow-unit wording was ambiguous for batch stories. Each counted unit was clarified as exactly one image operation, and both conditions were rerun in the same condition-specific sessions, which kept their earlier context. The superseded inputs, prompts, and outputs are kept in `runs/development/` and are excluded from reported scores.
+- The scenarios are small, structured, and built around a single formula. Perfect scores here do not predict performance on real backlogs.
+- Reference labels were checked with AI assistance, not by independent human annotators.
+- Each score reflects one recorded response. The model version and settings were not available.
+- In the augmented set, the last digit of each case ID corresponds to its verdict, which could have given the model a cue.
+- The recorded final responses for the augmented set are byte-identical to those from an earlier, superseded trial.
 
-`runs/grid_context_analysis.json` counts how many observed half-hour intensities exceed each finite reference threshold. Each value is treated as a candidate intensity held constant for a hypothetical day. These are context comparisons, not counts of actual daily violations or measured emissions.
+The model covers operational electricity emissions only. It is not a complete Software Carbon Intensity (SCI) assessment, which also includes embodied emissions.
 
-### Sources and attribution
+[docs/limitations.md](docs/limitations.md) gives the full list.
 
-1. Fabiano Dalpiaz, *Requirements data sets (user stories)*, 2018, v1, DOI https://doi.org/10.17632/7zbk8zsd8y.1. The `g18-neurohub.txt` file was downloaded from the Zenodo mirror https://zenodo.org/records/13880060. Six original line numbers, hashes, paraphrases and modifications are recorded in `provenance/story_mapping.json`. Generic file operations are explicitly specialized to image workflows. The curator notes uncertainty concerning original story rights. This archive distributes the attributed paraphrases and mapping, not the full original NeuroHub file. The optional download script retrieves that file from its publisher.
-2. National Energy System Operator (NESO), Carbon Intensity API, Great Britain, https://api.carbonintensity.org.uk, documentation https://carbon-intensity.github.io/api-definitions/, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. The source JSON and filtered 336 half-hour records for 1 October 2026 00:00 UTC to 8 October 2026 00:00 UTC are included. The API `actual` field reports estimated generation-related intensity in **gCO2/kWh** (minimum 45, maximum 247). These are not CO2-equivalent lifecycle factors. The extension caps therefore use CO2, while the original synthetic cases keep their stated CO2e basis.
+## Repository guide
 
-`provenance/source_manifest.json` records exact URLs, retrieval time, byte counts, and SHA-256 hashes. `fetch_sources.py` can refresh the fixed source URLs (requires internet), but upstream data can change. The included snapshot is authoritative for the recorded trial. `build_external_cases.py` regenerates the extension after downloading the original story file. `runs/external_reference_audit.md` records a separate AI-assisted arithmetic and source audit.
+| Path | Contents |
+|---|---|
+| `checker.py` | Unit conversion, threshold calculation, and verdict rules |
+| `prototype.py` | Command-line tool for inspecting cases and facts files |
+| `run_all.py` | Runs all tests and evaluations |
+| `evaluate.py`, `evaluate_external.py` | Scoring for the synthetic and augmented sets |
+| `export_dataset.py` | Builds the combined dataset files |
+| `test_*.py` | Tests |
+| `*_prompt.md` | The six prompts used for the recorded runs |
+| `data/scenarios_64.json` | All 64 scenario inputs, without labels |
+| `data/labels_64.json` | All 64 reference labels |
+| `data/` | Original scenario and reference files, combined exports, and grid data |
+| `runs/` | Saved LLM responses, checker results, metrics, and audit |
+| `runs/development/` | Superseded first trial of the augmented set, not scored |
+| `outputs/` | Combined reports for all 64 cases |
+| `provenance/` | Sources, hashes, story mapping, and run records |
+| `examples/` | Sample facts file |
+| `fetch_sources.py`, `build_external_cases.py` | Optional rebuild of the augmented set; needs a network connection |
+| `START_HERE.md` | Short walkthrough for VS Code |
+| `package_manifest.json` | SHA-256 hashes of the package files |
 
-## Study limitations
+`data/combined_cases.json` and `data/combined_cases.csv` contain inputs **and** labels. Do not give them to a model you are evaluating.
 
-- All three sets were created or annotated with AI assistance. Reference answers were rechecked by a separate, isolated AI execution, not by human annotators.
-- The model snapshot and decoding settings for the recorded runs were not available. Repeatability across fresh generations is unknown.
-- Numeric inputs are stylized or constructed. Nothing here is an operational measurement of electricity use or emissions.
-- The study does not establish real-world superiority of either condition, a benefit for human reviewers, or generalization to full backlogs.
+## Documentation
 
-Before using the study as a journal submission, review the full manuscript and all labels, verify the submission declarations, and arrange a persistent archive if required.
+- [Methodology](docs/methodology.md): calculation, verdict rules, missing information, and scoring
+- [Data provenance](docs/data_provenance.md): sources, augmentation, and recorded runs
+- [Reproduction](docs/reproduction.md): step-by-step replay and integrity checks
+- [Limitations](docs/limitations.md): what the results do and do not show
+- [Release notes](RELEASE_NOTES.md) and [release checklist](docs/release_checklist.md)
+
+## Citation and licence
+
+Citation details are in [CITATION.cff](CITATION.cff). No DOI has been assigned yet.
+
+Copyright 2026 Ayesha Iftikhar, Ayan Tufail, and Arfan Arshad.
+
+| Material | Licence |
+|---|---|
+| Code (`*.py`) | [MIT](LICENSE) |
+| Everything else, including scenarios, labels, prompts, saved responses, results, and documentation | [CC BY 4.0](LICENSE-DATA) |
+
+These licences cover the authors' own work. Third-party material keeps its own terms, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
