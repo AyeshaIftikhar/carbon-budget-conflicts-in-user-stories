@@ -9,8 +9,8 @@ date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/AyeshaIftikhar/carbon-budget-conflicts-in-user-stories"
 authors:
-  - family-names: Iftikhar
-    given-names: Ayesha
+  - family-names: Ayesha
+    given-names: Iftikhar
     affiliation: "School of Systems and Technology, University of Management and Technology, Lahore, Pakistan"
   - family-names: Tufail
     given-names: Ayan
