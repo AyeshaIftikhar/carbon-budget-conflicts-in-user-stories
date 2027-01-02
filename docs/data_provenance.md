@@ -71,11 +71,20 @@ The study record describes the synthetic labels as hand-calculated. The augmente
 
 The runs used ChatGPT Codex with its default model. The model version and decoding settings were not exposed. According to the study record, reference labels were withheld from these sessions. `provenance/experiment_manifest.json` holds the hashes of every input, prompt, label file, and response.
 
+The table above covers the earlier run. The [repeated runs](../added_analysis/README.md) of the augmented set used these prompts:
+
+| Approach | Prompt                            | Saved responses                                    |
+|----------|-----------------------------------|----------------------------------------------------|
+| Direct   | `external_direct_prompt_rerun.md` | `added_analysis/rerun/responses/direct_run*.json`  |
+| Hybrid   | `external_extract_prompt.md`      | `added_analysis/rerun/responses/extract_run*.json` |
+
+The two direct prompts differ only in the threshold unit: g CO2e/kWh in the earlier run and g CO2/kWh in the repeated runs. `provenance/experiment_manifest.json` covers the earlier run only. Hashes for the repeated-run files are in `package_manifest.json`.
+
 **Do not edit prompts or saved responses.** They are the record behind the reported results.
 
 ## Files changed since the original archive
 
-The scenarios, labels, prompts, saved responses, provenance records, evaluation outputs, and `checker.py` are identical to the supplied prototype archive. Three scripts differ, and their outputs do not:
+The scenarios, labels, six original prompts, earlier saved responses, provenance records, evaluation outputs, and `checker.py` are identical to the supplied prototype archive. Three scripts differ, and their outputs do not:
 
 | File                   | Change                                                                                |
 |------------------------|---------------------------------------------------------------------------------------|

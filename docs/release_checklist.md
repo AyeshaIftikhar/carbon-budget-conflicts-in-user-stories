@@ -14,11 +14,11 @@ For the authors. Steps for publishing v1.0.0 and adding its DOI.
 
 Zenodo can archive a GitHub release automatically:
 
-1. Complete the items above and commit the changes.
+1. Complete the items above and commit the changes, including `added_analysis/` and `external_direct_prompt_rerun.md`. The manifest lists these files, so the integrity check fails without them.
 2. Push the finished files to the public GitHub repository.
 3. Sign in to [Zenodo](https://zenodo.org) with GitHub and switch the repository on in Zenodo's GitHub settings. Do this **before** creating the release, because earlier releases are not archived.
 4. Set `date-released` in `CITATION.cff`, and remove the "not yet released" status from `RELEASE_NOTES.md`.
-5. Update the hashes of the changed files in `package_manifest.json`, then repeat steps 1 and 2 of the [reproduction guide](reproduction.md).
+5. Update the hashes of the changed files in `package_manifest.json`, then repeat steps 1 to 3 of the [reproduction guide](reproduction.md).
 6. Create a GitHub release tagged `v1.0.0`, using `RELEASE_NOTES.md` as its description.
 7. Open the new Zenodo record and check its title, authors, licence, and files.
 
@@ -43,4 +43,4 @@ With the GitHub route, the DOI is issued after the release, so it appears in the
 
 Keep the DOI placeholder until Zenodo issues the DOI:
 
-> The prototype source code, 64 evaluation scenarios, reference labels, saved model outputs, and reproduction instructions are available at https://github.com/AyeshaIftikhar/carbon-budget-conflicts-in-user-stories. The version accompanying this manuscript is archived at [DOI URL]. Source-derived scenarios include provenance information identifying the original datasets and the assumptions introduced for this study.
+> The prototype source code, 64 evaluation scenarios, reference labels, saved model outputs, repeated runs, and reproduction instructions are available at https://github.com/AyeshaIftikhar/carbon-budget-conflicts-in-user-stories. The version accompanying this manuscript is archived at [DOI URL]. Source-derived scenarios include provenance information identifying the original datasets and the assumptions introduced for this study.

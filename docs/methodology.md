@@ -9,6 +9,8 @@ Each scenario set was given to an LLM in two ways:
 
 Both are scored against the same reference labels.
 
+All three sets were used in the earlier run. The augmented set was later run again with three tools (see [Repeated runs](#repeated-runs)).
+
 ## Threshold calculation
 
 The checker needs four facts:
@@ -121,3 +123,29 @@ Both approaches gave the original reading. Under the alternative readings, each 
 For the augmented set, `evaluate_external.py` counts how many of the 336 historical half-hour intensities exceed each threshold. For EXT03-2, 155 values exceed 150 g CO2/kWh and one equals it.
 
 Each value is treated as if it held for a whole hypothetical day. The counts describe possible grid conditions, not actual days on which a budget was exceeded.
+
+## Repeated runs
+
+The 24 augmented cases were given to ChatGPT, Gemini, and Claude in new chats, once per tool for each approach. `added_analysis/rerun/make_packets.py` prepared the inputs:
+
+- Case IDs were replaced with random codes, and the order was shuffled with a fixed seed.
+- The `family`, `source_record`, and `provenance` fields were removed. The case wording, scope, and context were not changed.
+- The direct prompt asked for the threshold in g CO2/kWh instead of g CO2e/kWh. The hybrid prompt was not changed.
+
+`score_rerun.py` restores the original IDs and uses `checker.py` for the hybrid approach. It applies the verdict, threshold, evidence, and joint rules above, and does not report macro-F1.
+
+## Baseline without an LLM
+
+`added_analysis/scripts/text_rule_baseline.py` reads the quantities in the augmented cases with regular expressions and applies the same verdict rules. It was written after seeing the case wording, so it shows how regular the cases are, not how well rules would work on other stories. It also checks how many verdicts can be guessed from the last digit of the original case ID.
+
+## Daily intensity analysis
+
+`added_analysis/scripts/daily_intensity_analysis.py` uses the same 336 half-hour values, but calculates one load-weighted intensity per UTC day under three stylised schedules:
+
+| Schedule   | Electricity use                                                       |
+|------------|-----------------------------------------------------------------------|
+| `even`     | Equal in all 48 half-hours                                            |
+| `cleanest` | Equal in the 24 lowest-intensity half-hours, chosen with hindsight    |
+| `dirtiest` | Equal in the 24 highest-intensity half-hours                          |
+
+A day is counted when its load-weighted intensity is strictly above the threshold. The schedules are illustrations, not measured electricity use.

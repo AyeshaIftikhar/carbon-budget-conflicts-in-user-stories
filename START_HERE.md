@@ -1,6 +1,6 @@
 # Carbon Budget Conflict Prototype with All 64 Cases
 
-This package contains the final deterministic prototype, the complete scenario dataset, reference answers, original recorded LLM outputs, provenance, tests, and offline evaluation scripts used by the paper. Convenience commands below replay the recorded experiment; they do not run a fresh LLM.
+This package contains the final deterministic prototype, the complete scenario dataset, reference answers, original recorded LLM outputs, six repeated LLM runs on the augmented cases, provenance, tests, and offline evaluation scripts used by the paper. The commands below replay saved responses; they do not run a fresh LLM.
 
 ## Quick start in VS Code
 
@@ -12,11 +12,32 @@ This package contains the final deterministic prototype, the complete scenario d
 python3 run_all.py
 ```
 
-On Windows, use `python run_all.py` or `py run_all.py` if `python3` is unavailable. Python 3.10 or newer is recommended. The package uses the Python standard library only. No pip installation, API key, or internet connection is needed for saved-output replay.
+On Windows, use `python run_all.py` or `py run_all.py` if `python3` is unavailable. Python 3.10 or newer is recommended. The package uses the Python standard library only. No pip installation, API key, or internet connection is needed for saved-output replay. Only the optional figure script needs a package, matplotlib.
 
 The command runs the 13 existing tests, replays all three sets, scores all 64 cases under their original reference interpretations, and reports the primary analysis on the 62 unambiguous cases. A09 and B09 remain in the data and sensitivity analyses.
 
-Expected primary replay results for both conditions are 62/62 correct verdicts, 48/48 correct finite thresholds, 48/48 exact clause sets, and macro-F1 1.00. These are scores against the study references, which have AI-assisted checks but no independent human annotation. They are not fresh model results or evidence of generalization.
+Expected primary replay results of the earlier run, for both conditions, are 62/62 correct verdicts, 48/48 correct finite thresholds, 48/48 exact clause sets, and macro-F1 1.00. These are scores against the study references, which have AI-assisted checks but no independent human annotation. They are not fresh model results or evidence of generalization.
+
+## Score the repeated runs
+
+The 24 augmented cases were later run again with ChatGPT, Gemini, and Claude. `run_all.py` does not score these runs. Use:
+
+```sh
+python3 added_analysis/rerun/score_rerun.py .
+python3 added_analysis/scripts/text_rule_baseline.py .
+python3 added_analysis/scripts/daily_intensity_analysis.py .
+```
+
+The first command should show `verdicts 24/24, thresholds 18/18, clauses 18/18, all correct 24/24` for each of the six runs. The second scores a baseline that uses no LLM, and the third compares the thresholds with daily grid intensity.
+
+To redraw the figures, which needs an internet connection if matplotlib is not installed:
+
+```sh
+python3 -m pip install matplotlib
+python3 added_analysis/scripts/make_figures.py
+```
+
+See `added_analysis/README.md` for the scores, file list, and cautions.
 
 ## Inspect the prototype
 
@@ -53,7 +74,7 @@ A case replay shows the scenario text, saved extracted facts, and the checker's 
 
 - `checker.py`: deterministic unit normalization, extracted-scope checks, threshold arithmetic, and verdict rules. The original checker is unchanged.
 - `prototype.py`: convenience CLI to inspect or replay the checker.
-- `run_all.py`: single-command offline verification and combined 64-case reports.
+- `run_all.py`: single-command offline verification and combined 64-case reports for the earlier run.
 - `evaluate.py`: original initial/stress evaluation and ambiguity sensitivity analyses.
 - `evaluate_external.py`: augmented-set evaluation and historical-grid context comparisons.
 - `export_dataset.py`: combined JSON/CSV exports.
@@ -61,6 +82,9 @@ A case replay shows the scenario text, saved extracted facts, and the checker's 
 - `outputs/results_64.csv` and `outputs/results_64.json`: final per-case comparison exports.
 - `outputs/metrics_all.json`: primary-62 and original-interpretation-64 metrics.
 - `outputs/replay_log.txt`: commands and their captured output.
+- `external_direct_prompt.md`: augmented direct prompt for the earlier run, with thresholds in g CO2e/kWh.
+- `external_direct_prompt_rerun.md`: the same prompt for the repeated runs, in g CO2/kWh.
+- `added_analysis/`: repeated runs, baseline without an LLM, daily grid-intensity analysis, and figures.
 - `runs/`: original responses, derived results, audits, and superseded development trial.
 - `provenance/`: source URLs, hashes, retrieval records, story mappings, and experiment metadata.
 
@@ -70,6 +94,6 @@ The 40 initial/stress scenarios are AI-generated. The 24 augmented cases use par
 
 A conflict is proven strictly above the calculated threshold. Equality at the cap is allowed. A no-conflict verdict applies to the encoded lower-bound model and does not guarantee actual deployment emissions. Historical half-hour values are candidate constant-intensity daily contexts, not measured daily carbon-budget breaches.
 
-Exact model snapshots and decoding settings were not exposed for the recorded trials. The augmented set was developed after initial results and rerun after a wording correction in sessions retaining prior context. Keep these limitations when using or reporting the data. Human review of the labels remains necessary for a stronger validation study.
+Exact model snapshots and decoding settings were not exposed for the earlier run. The repeated runs used each tool's default settings, and `added_analysis/rerun/RUN_LOG.md` records the model names shown. The augmented set was developed after initial results and rerun after a wording correction in sessions retaining prior context. Keep these limitations when using or reporting the data. Human review of the labels remains necessary for a stronger validation study.
 
 See `README.md` for the original replication notes, full source attribution, and dataset construction details. Source-refresh scripts are optional and require internet; they are not part of offline replay. The full original NeuroHub file is retrieved separately from its publisher rather than redistributed here.

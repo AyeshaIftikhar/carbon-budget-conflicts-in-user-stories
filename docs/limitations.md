@@ -31,14 +31,29 @@ Some features of the scenario files could reveal the answer without any calculat
 - **Clause positions in the augmented set.** The supporting clauses are always 2, 3, 4, and 5.
 - **Case order in the initial set.** From A05 to A24, the verdicts repeat in a fixed cycle of four.
 
-## Recorded model runs
+## Recorded model runs (earlier run)
+
+These points describe the earlier run, whose responses are in `runs/`.
 
 - The model version and decoding settings were not available. It cannot be confirmed that every set used the same model.
 - Each score comes from one saved response, so variation between runs is unknown.
 - The augmented set was rerun after a wording correction, in sessions that still held the earlier context.
 - The saved responses for that rerun are byte-identical to those of the first trial, for both approaches. The files do not show why.
-- The augmented direct prompt asks for a threshold in g CO2e/kWh, although the scenarios use CO2. The numerical scores are unaffected because no conversion is involved.
+- The augmented direct prompt, `external_direct_prompt.md`, asked for a threshold in g CO2e/kWh, although the scenarios use CO2. The numerical scores are unaffected because no conversion is involved.
 - ChatGPT Codex helped to create the scenarios and check the labels, and was also the system evaluated.
+
+## Repeated runs
+
+The 24 augmented cases were later run again with three tools, with full marks in all six runs. See [added_analysis/README.md](../added_analysis/README.md).
+
+- **Variation within a model is still unknown.** Each tool was run once per approach.
+- **Two direct replies are byte-identical.** They are logged as ChatGPT and Claude, and the authors confirm that they come from separate chats. All three direct replies contain the same answers as the earlier run. The authors formatted the JSON after pasting, which removed any differences in layout, so the saved files are not the raw replies.
+- **The original chats were not kept.** All six runs used temporary chats, so the formatted files cannot be checked against the raw replies.
+- **The cases are easy to solve by rule.** A text-matching baseline without an LLM gets every verdict and threshold right. It was written after seeing the case wording.
+- **Only some cues were removed.** Case IDs, case order, and the `provenance` field no longer reveal the answer. The supporting clauses are still always 2, 3, 4, and 5, and the control cases still say that quantities are missing.
+- **The initial and stress sets were not rerun.**
+- **Model details are incomplete.** All runs used each tool's default settings, whose values are not recorded. Gemini was set to "Auto" and did not show the exact model.
+- **The direct prompt differs by one unit.** The repeated runs used `external_direct_prompt_rerun.md`, which asks for a threshold in g CO2/kWh. The earlier run used `external_direct_prompt.md`, which says g CO2e/kWh. The hybrid prompt was the same in both.
 
 ## Checker
 

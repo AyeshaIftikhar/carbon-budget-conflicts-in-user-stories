@@ -1,0 +1,56 @@
+{
+  "direct_run1": {
+    "verdict": 24,
+    "threshold": 18,
+    "clauses": 18,
+    "joint": 24,
+    "cases": 24,
+    "finite_cases": 18,
+    "mismatches": []
+  },
+  "direct_run2": {
+    "verdict": 24,
+    "threshold": 18,
+    "clauses": 18,
+    "joint": 24,
+    "cases": 24,
+    "finite_cases": 18,
+    "mismatches": []
+  },
+  "direct_run3": {
+    "verdict": 24,
+    "threshold": 18,
+    "clauses": 18,
+    "joint": 24,
+    "cases": 24,
+    "finite_cases": 18,
+    "mismatches": []
+  },
+  "extract_run1": {
+    "verdict": 24,
+    "threshold": 18,
+    "clauses": 18,
+    "joint": 24,
+    "cases": 24,
+    "finite_cases": 18,
+    "mismatches": []
+  },
+  "extract_run2": {
+    "verdict": 24,
+    "threshold": 18,
+    "clauses": 18,
+    "joint": 24,
+    "cases": 24,
+    "finite_cases": 18,
+    "mismatches": []
+  },
+  "extract_run3": {
+    "verdict": 24,
+    "threshold": 18,
+    "clauses": 18,
+    "joint": 24,
+    "cases": 24,
+    "finite_cases": 18,
+    "mismatches": []
+  }
+}

@@ -1,0 +1,764 @@
+[
+    {
+        "id": "CASE-4205",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 2400,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.54,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 43.20,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-7367",
+        "facts": [
+            {
+                "id": "G",
+                "source": "2",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-5381",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 600,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 3.6,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 120.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-8674",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 600,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 3.6,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.0264,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-7872",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 2400,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.54,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.0144,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-7468",
+        "facts": [
+            {
+                "id": "G",
+                "source": "2",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-9637",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 1000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.4,
+                "unit": "Wh",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.032,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-4020",
+        "facts": [
+            {
+                "id": "G",
+                "source": "2",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-6603",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 800,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.144,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 5.760,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-1794",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 12000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.1,
+                "unit": "kWh",
+                "per": 1000
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 480.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-2996",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 800,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.144,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.00032,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-2087",
+        "facts": [
+            {
+                "id": "G",
+                "source": "2",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-1397",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 800,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.144,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.007904,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-9599",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 12000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.1,
+                "unit": "kWh",
+                "per": 1000
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.054,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-8006",
+        "facts": [
+            {
+                "id": "G",
+                "source": "2",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-6934",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 5000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 80,
+                "unit": "mWh",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.06,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-9703",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 5000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 80,
+                "unit": "mWh",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 8.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-9430",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 600,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 3.6,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.21,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-5508",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 12000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.1,
+                "unit": "kWh",
+                "per": 1000
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-1691",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 5000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 80,
+                "unit": "mWh",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 120.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-4902",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 1000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.4,
+                "unit": "Wh",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 100.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-2220",
+        "facts": [
+            {
+                "id": "G",
+                "source": "2",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-6099",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 1000,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.4,
+                "unit": "Wh",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 12.0,
+                "unit": "g",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    },
+    {
+        "id": "CASE-7434",
+        "facts": [
+            {
+                "id": "W",
+                "source": "2",
+                "scope": "target",
+                "value": 2400,
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "E",
+                "source": "3",
+                "scope": "target",
+                "value": 0.54,
+                "unit": "kJ",
+                "per": 1
+            },
+            {
+                "id": "C",
+                "source": "4",
+                "scope": "target",
+                "value": 0.08892,
+                "unit": "kg",
+                "period": "day",
+                "uniform": true
+            },
+            {
+                "id": "G",
+                "source": "5",
+                "scope": "target",
+                "low": 45,
+                "high": 247,
+                "unit": "g/kWh"
+            }
+        ]
+    }
+]
